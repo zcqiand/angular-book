@@ -1,0 +1,9 @@
+@if (cards.length === 0) {
+  <p>暂无数据</p>
+} @else {
+  @for (card of cards; track card.id) {
+    <div class="card">{{ card.name }}</div>
+  } @empty {
+    <p>列表为空</p>
+  }
+}

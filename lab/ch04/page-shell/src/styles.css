@@ -1,0 +1,36 @@
+/* 全局样式：组件级样式接线待第 7 章，本工程清单 4-4..4-6 未含 styleUrl，外观暂由此文件承载 */
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  margin: 0;
+  color: #1f2933;
+}
+
+h1 {
+  margin: 0;
+  padding: 16px 24px;
+  background: #1f2933;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+main {
+  padding: 24px;
+}
+
+.card {
+  border: 1px solid #cbd2d9;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+}
+
+button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+footer,
+.status-bar {
+  padding: 12px 24px;
+  border-top: 1px solid #cbd2d9;
+}

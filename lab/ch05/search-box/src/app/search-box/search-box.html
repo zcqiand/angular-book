@@ -1,0 +1,8 @@
+<input [value]="value()" (input)="onType($event)" />
+<ul>
+  @for (item of items; track item.id) {
+    <li>
+      <button (click)="pick(item)">{{ item.label }}</button>
+    </li>
+  }
+</ul>

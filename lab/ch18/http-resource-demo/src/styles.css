@@ -1,0 +1,21 @@
+/* 全局样式：三件套演示（错误框/空态/列表） */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+  color: #1a1a1a;
+}
+
+.error-box {
+  border: 1px solid #d33;
+  background: #fdf0f0;
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.error-box button {
+  margin-top: 0.5rem;
+}
+
+.empty {
+  color: #777;
+}

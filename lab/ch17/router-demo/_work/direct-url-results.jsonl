@@ -1,0 +1,5 @@
+{"url":"/login","status":200,"finalUrl":"http://localhost:4217/login","body":"登录页returnUrl：（无）以管理员登录以审核员登录以普通用户登录"}
+{"url":"/admin","status":200,"finalUrl":"http://localhost:4217/login?returnUrl=%2Fadmin","body":"登录页returnUrl：/admin以管理员登录以审核员登录以普通用户登录"}
+{"url":"/reviewer","status":200,"finalUrl":"http://localhost:4217/login?returnUrl=%2Freviewer","body":"登录页returnUrl：/reviewer以管理员登录以审核员登录以普通用户登录"}
+{"url":"/user","status":200,"finalUrl":"http://localhost:4217/user","body":"普通用户页欢迎回来"}
+{"url":"/admin/projects/42/tasks/7","status":200,"finalUrl":"http://localhost:4217/login?returnUrl=%2Fadmin%2Fprojects%2F42%2Ftasks%2F7","body":"登录页returnUrl：/admin/projects/42/tasks/7以管理员登录以审核员登录以普通用户登录"}

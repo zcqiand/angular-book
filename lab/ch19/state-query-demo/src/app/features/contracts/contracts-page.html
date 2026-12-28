@@ -1,0 +1,27 @@
+<section class="toolbar">
+  <input type="search" placeholder="按名称筛选" [value]="filter.keyword()" (input)="onSearch($event)" />
+  <button type="button" (click)="filter.setKeyword('')" [disabled]="!filter.hasKeyword()">清空筛选</button>
+</section>
+
+<section class="new-contract">
+  <input type="text" #nameInput placeholder="新合同名称" />
+  <button
+    type="button"
+    (click)="submit(nameInput.value); nameInput.value = ''"
+    [disabled]="addContract.isPending()"
+  >
+    新增
+  </button>
+</section>
+
+@if (contracts.isPending()) {
+  <p class="loading">加载中……</p>
+} @else if (contracts.isError()) {
+  <p class="error">{{ contracts.error().message }}</p>
+} @else {
+  <ul>
+    @for (c of contracts.data(); track c.id) {
+      <li>{{ c.name }}</li>
+    }
+  </ul>
+}

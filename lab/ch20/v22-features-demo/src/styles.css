@@ -1,0 +1,8 @@
+/* 全局样式：最小化，仅保证示例页可读 */
+body {
+  font-family: sans-serif;
+  margin: 1rem;
+}
+nav a {
+  margin-right: 0.75rem;
+}

@@ -1,0 +1,16 @@
+# Compiled output
+/dist
+/out-tsc
+
+# Dependencies
+/node_modules
+
+# IDEs and editors
+/.idea
+*.launch
+.settings/
+
+# Misc
+/.angular/cache
+npm-debug.log
+test-results/

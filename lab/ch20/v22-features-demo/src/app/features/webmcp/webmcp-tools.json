@@ -1,0 +1,5 @@
+{
+  "tools": [
+    { "name": "get_contract", "description": "读取合同详情" }
+  ]
+}

@@ -1,0 +1,6 @@
+<form>
+  <input [formField]="f.name" />
+  @if (f.name().invalid()) {
+    <p>名称不能为空</p>
+  }
+</form>

@@ -1,0 +1,14 @@
+<dialog #dialogEl (close)="onClosed()">
+  <header>
+    <!-- 具名槽位一：标题由调用方投影，壳组件不持有标题文字 -->
+    <ng-content select="[dialogTitle]" />
+  </header>
+  <div class="dialog-body">
+    <!-- 默认槽位：正文内容直接投影 -->
+    <ng-content />
+  </div>
+  <footer>
+    <!-- 具名槽位二：操作按钮与回调由调用方决定 -->
+    <ng-content select="[dialogActions]" />
+  </footer>
+</dialog>

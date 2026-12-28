@@ -1,0 +1,10 @@
+@if (user(); as u) {
+  <p>当前用户：{{ u.name }}</p>
+} @else {
+  <p>当前用户：{{ displayName() }}</p>
+}
+<ul>
+  @for (c of contracts(); track c.id) {
+    <li>{{ c.title }}：{{ c.amount }}</li>
+  }
+</ul>

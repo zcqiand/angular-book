@@ -1,0 +1,17 @@
+<main class="page">
+  <h1>设备台账</h1>
+
+  <section class="toolbar">
+    <button type="button" (click)="dialogVisible.set(true)">清空选择</button>
+  </section>
+
+  <app-data-table-shell [rows]="rows" [columns]="columns" />
+
+  <app-dialog-shell [(open)]="dialogVisible" (closed)="onDialogClosed()">
+    <h3 dialogTitle>确认清空</h3>
+    <p>将撤销当前临时选择（{{ selectedId() ?? '无' }}），此操作不能恢复。</p>
+    <div dialogActions>
+      <button type="button" (click)="dialogVisible.set(false)">取消</button>
+    </div>
+  </app-dialog-shell>
+</main>

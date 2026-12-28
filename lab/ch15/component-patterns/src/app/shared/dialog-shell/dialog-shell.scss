@@ -1,0 +1,35 @@
+// 壳只管住不变的部分：弹层外观、遮罩（::backdrop）、标题条与操作区
+// 的样式在本文件维护一份，所有调用方投影进来的标题与按钮共用这一份。
+// 改此一处，全部调用页同时生效（对照验证见 dialog-shell.spec.ts 的
+// 双宿主用例：两个内容完全不同的宿主，壳内 chrome 结构只有一份）。
+.dialog-shell {
+  border: none;
+  border-radius: 8px;
+  padding: 0;
+  min-width: 320px;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+  }
+
+  header {
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+    // 颜色会被投影进来的标题元素继承：调用方不写任何标题样式
+    color: #1a1a1a;
+    font-weight: 600;
+  }
+
+  .dialog-body {
+    padding: 16px;
+    color: #333333;
+  }
+
+  footer {
+    padding: 12px 16px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,28 @@
+<table>
+  <thead>
+    <tr>
+      @for (col of columns(); track col.field) {
+        <th>{{ col.title }}</th>
+      }
+    </tr>
+  </thead>
+  <tbody>
+    @for (row of rows(); track row) {
+      <tr>
+        @for (col of columns(); track col.field) {
+          <td>
+            @if (col.cell) {
+              <!-- 自定义单元格形态：调用方在列描述上给出 cell 模板后改走投影（清单 15-6 注释的启用形态） -->
+              <ng-container
+                [ngTemplateOutlet]="col.cell"
+                [ngTemplateOutletContext]="{ $implicit: row }"
+              />
+            } @else {
+              {{ row[col.field] }}
+            }
+          </td>
+        }
+      </tr>
+    }
+  </tbody>
+</table>

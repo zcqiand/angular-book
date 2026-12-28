@@ -1,0 +1,13 @@
+<section (mousemove)="0">
+  <h2>列表（改造前）</h2>
+  <p>无关区域：本容器绑定一次 mousemove 监听，移动鼠标模拟与列表无关的页面交互。</p>
+  <input type="text" #input (input)="onKeyword(input.value)" placeholder="搜索条目名称" />
+  <ul>
+    @for (row of filtered; track row.id) {
+      <li>{{ row.label }}：{{ row.score }} 分</li>
+    } @empty {
+      <li>没有匹配的条目</li>
+    }
+  </ul>
+  <p>检查计数显示在「OnPush 信号版」页的面板：两页共用同一 CdCounterService 实例读数。</p>
+</section>

@@ -1,0 +1,5 @@
+/* 全局样式：本章演示以构建与部署为主，页面样式保持最小 */
+body {
+  font-family: sans-serif;
+  margin: 2rem;
+}

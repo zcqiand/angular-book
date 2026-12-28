@@ -1,0 +1,11 @@
+<main class="lab-shell">
+  <nav class="lab-switch">
+    <button type="button" [class.active]="page() === 'before'" (click)="page.set('before')">优化前</button>
+    <button type="button" [class.active]="page() === 'after'" (click)="page.set('after')">优化后</button>
+  </nav>
+  @if (page() === 'before') {
+    <app-list-page-before />
+  } @else {
+    <app-list-page-after />
+  }
+</main>

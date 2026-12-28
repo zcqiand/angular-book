@@ -1,0 +1,34 @@
+<section class="page" (mousemove)="onMouseMove()">
+  <header class="page-head">
+    <h2>优化前：基线列表页</h2>
+    <p class="page-note">默认检查策略 · 统计图直接渲染 · hero 直接引 PNG · 行按 $index 对齐</p>
+  </header>
+
+  <img class="hero" src="assets/hero.png" alt="实验室照片">
+
+  <ul class="rows">
+    @for (item of filteredItems(); track $index) {
+      <li class="row" [attr.data-id]="item.id">
+        <input class="row-check" type="checkbox" (change)="onToggleDone(item.id)" [attr.aria-label]="'标记完成 ' + item.id">
+        <span class="row-title">{{ item.title }}</span>
+        <details class="row-detail">
+          <summary>详情</summary>
+          <p class="row-detail-body">id={{ item.id }} · 状态 {{ item.status }}</p>
+        </details>
+        @switch (item.status) {
+          @case ('ready') {
+            <span class="badge badge-ready">就绪</span>
+          }
+          @case ('testing') {
+            <span class="badge badge-testing">测试中</span>
+          }
+          @default {
+            <span class="badge badge-queued">排队</span>
+          }
+        }
+      </li>
+    }
+  </ul>
+
+  <app-stats-panel />
+</section>

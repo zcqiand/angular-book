@@ -1,0 +1,14 @@
+<input
+  type="text"
+  [value]="keyword()"
+  (input)="onInput($event)"
+  placeholder="输入关键字搜索"
+/>
+
+<ul>
+  @for (r of results(); track r.id) {
+    <li>{{ r.title }}</li>
+  } @empty {
+    <li>没有匹配的结果</li>
+  }
+</ul>

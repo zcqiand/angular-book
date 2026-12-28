@@ -1,0 +1,14 @@
+<section class="stats-panel">
+  <h3 class="stats-title">统计图区块</h3>
+  <ul class="stats-bars">
+    @for (bar of bars; track bar.label) {
+      <li class="stats-row">
+        <span class="stats-label">{{ bar.label }}</span>
+        <span class="stats-track">
+          <span class="stats-bar" [style.width.%]="barWidth(bar.value)"></span>
+        </span>
+        <span class="stats-value">{{ bar.value }}</span>
+      </li>
+    }
+  </ul>
+</section>

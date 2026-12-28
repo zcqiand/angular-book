@@ -1,0 +1,11 @@
+<div class="chart">
+  @for (bar of bars; track bar.label) {
+    <div class="bar-row">
+      <span class="bar-label">{{ bar.label }}</span>
+      <div class="bar-track">
+        <div class="bar-fill" [style.width.%]="bar.value"></div>
+      </div>
+      <span>{{ bar.value }}</span>
+    </div>
+  }
+</div>

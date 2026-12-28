@@ -1,0 +1,12 @@
+/* CDK 原语样式自掌：视口高度 240 像素、行高与 itemSize 一致为 48 像素（7.6 节口径） */
+.viewport {
+  height: 240px;
+  border: 1px solid #cbd2d9;
+}
+
+.row {
+  height: 48px;
+  line-height: 48px;
+  padding: 0 16px;
+  border-bottom: 1px solid #e2e8f0;
+}

@@ -1,0 +1,30 @@
+<form #filterForm="ngForm" (ngSubmit)="onSubmit(filterForm)">
+  <input
+    name="keyword"
+    [(ngModel)]="filters.keyword"
+    required
+    #kw="ngModel"
+    #keywordInput
+    placeholder="输入设备名称关键字"
+  />
+  @if (submitted && kw.invalid) {
+    <p>请输入关键字后再提交</p>
+  }
+  <select name="category" [(ngModel)]="filters.category" (change)="onCategoryChange()">
+    <option value="全部">全部</option>
+    <option value="光学">光学</option>
+    <option value="离心">离心</option>
+    <option value="显微">显微</option>
+  </select>
+  <button type="submit">筛选</button>
+  <button type="button" (click)="resetAll(filterForm)">重置</button>
+</form>
+<button type="button" (click)="applyFilter(keywordInput.value)">按名称快筛</button>
+
+<ul>
+  @for (item of filteredItems; track item.id) {
+    <li>{{ item.name }}（{{ item.category }}）</li>
+  } @empty {
+    <li>没有匹配的设备</li>
+  }
+</ul>

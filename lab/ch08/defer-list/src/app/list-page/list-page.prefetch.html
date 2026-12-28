@@ -1,0 +1,33 @@
+@if (status === 'loading') {
+  <p>加载中</p>
+} @else if (status === 'error') {
+  <p>加载失败</p>
+} @else {
+  @for (row of rows; track row.id; let i = $index) {
+    <p>{{ i + 1 }}. {{ row.name }}（{{ row.category }}）</p>
+  } @empty {
+    <p>没有设备数据</p>
+  }
+}
+
+@switch (status) {
+  @case ('loading') {
+    <span class="badge badge-loading">加载中</span>
+  }
+  @case ('error') {
+    <span class="badge badge-error">错误</span>
+  }
+  @default {
+    <span class="badge badge-ready">就绪</span>
+  }
+}
+
+@defer (on viewport; prefetch on idle) {
+  <app-chart-panel />
+} @placeholder {
+  <p>图表区待加载</p>
+} @loading (minimum 200ms) {
+  <p>图表加载中</p>
+} @error {
+  <p>加载失败</p>
+}

@@ -1,0 +1,13 @@
+@use '@angular/material' as mat;
+
+// 全局主题：Material v22 以单一 mixin 配置颜色、排版与密度，
+// 色板与字体取值以 lab/ch07 实测生成值为准（截至 Angular v22.x）
+html {
+  @include mat.theme(
+    (
+      color: mat.$azure-palette,
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}

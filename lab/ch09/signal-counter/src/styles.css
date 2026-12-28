@@ -1,0 +1,24 @@
+/* 全局样式：改造前后两个计数页共用的基础排版 */
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  margin: 0;
+  padding: 24px;
+  color: #1f2933;
+}
+
+section {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  margin-right: 8px;
+  padding: 4px 14px;
+  cursor: pointer;
+}
+
+ul {
+  padding-left: 20px;
+}

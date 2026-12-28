@@ -1,0 +1,14 @@
+<section>
+  <h2>计数页（改造前）</h2>
+  <p>计数：{{ count }}，倍数：{{ getDouble() }}</p>
+  <button type="button" (click)="increment()">加 1</button>
+  <button type="button" (click)="reset()">重置</button>
+
+  <h3>轮次与合计</h3>
+  <p>合计得分：{{ getTotalScore() }}</p>
+  <ul>
+    @for (item of items; track item.id) {
+      <li>{{ item.label }}：{{ item.score }} 分</li>
+    }
+  </ul>
+</section>

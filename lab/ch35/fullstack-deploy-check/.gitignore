@@ -1,0 +1,6 @@
+# ch35 验证工程——过程件不入库（正式区/临时区纪律）
+_work/
+_WORK-*
+node_modules/
+dist/
+.angular/

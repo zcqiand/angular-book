@@ -1,0 +1,22 @@
+<form [formRoot]="contractForm">
+  <div class="grid2">
+    <label>
+      合同编号 *
+      <input [formField]="contractForm.contractCode" />
+      @if (contractForm.contractCode().touched() && contractForm.contractCode().invalid()) {
+        @for (e of contractForm.contractCode().errors(); track e.kind) {
+          <span class="err">{{ e.message }}</span>
+        }
+      }
+    </label>
+    <!-- ……（其余 15 个字段同形：必填 6 项照 schema 回显，可选项只绑值）…… -->
+    <label>
+      状态
+      <select [formField]="contractForm.status">
+        <option value="active">在用</option>
+        <option value="archived">已归档</option>
+      </select>
+    </label>
+  </div>
+  <button type="submit">保存</button>
+</form>

@@ -1,0 +1,10 @@
+/* 全局样式：对照工程只做最小排版，正文页面级样式不进本工程。 */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 720px;
+}
+
+li {
+  line-height: 1.8;
+}

@@ -1,0 +1,21 @@
+graph TB
+  subgraph R["请求层"]
+    INT["拦截器链<br/>baseUrl 前缀 / Bearer 头 / 401 处理"]
+    CLAIM["tenant claim<br/>令牌载荷，后端签发与校验"]
+    INT --> CLAIM
+  end
+  subgraph T["租户层"]
+    SW["租户切换器<br/>M00.F02.I03 / M01.F03.I01"]
+    STORE["TenantStoreService<br/>会话与当前租户"]
+    SW -->|POST /me/tenants/:id/switch| STORE
+  end
+  subgraph P["权限层"]
+    LOGIN["登录入口 saas 仓 M01.F04.I03"]
+    GUARD["authGuard 单守卫"]
+    ROLE["租户角色 M00.F03<br/>I02 创建 / I04 编辑 / I05 删除"]
+    MATRIX["角色权限矩阵 M00.F04<br/>I02 查询 / I03 整批设置 / I04 清空"]
+    LOGIN --> GUARD
+    ROLE --> MATRIX
+  end
+  STORE -->|accessToken| INT
+  CLAIM --> GUARD

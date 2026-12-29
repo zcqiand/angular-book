@@ -1,0 +1,23 @@
+/* 全局样式：对照工程只做最小排版，表单类名见 contract-form.html。 */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 720px;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1.5rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.err {
+  color: #b3261e;
+  font-size: 0.85rem;
+}

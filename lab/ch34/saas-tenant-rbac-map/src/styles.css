@@ -1,0 +1,6 @@
+/* 全局样式：复刻工程只做最小排版。 */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem auto;
+  max-width: 720px;
+}

@@ -1,0 +1,12 @@
+    <mat-menu #menu="matMenu">
+      <div class="menu-label">{{ username() }}</div>
+      <button
+        mat-menu-item
+        data-testid="user-menu-logout"
+        data-fn="M01.F04.I06"
+        (click)="logout.emit()"
+      >
+        <mat-icon>logout</mat-icon>
+        <span>登出</span>
+      </button>
+    </mat-menu>

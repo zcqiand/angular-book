@@ -1,0 +1,6 @@
+{
+  "name": "contract-summary",
+  "description": "按合同编号汇总金额与状态，输出一句话结论",
+  "when_to_use": "用户要求汇总某份合同的数据时",
+  "inputs": { "contract_id": "string" }
+}

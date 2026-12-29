@@ -1,0 +1,2906 @@
+[
+  {
+    "title": "代码清单1-1: 根组件 App，三角图的组件顶点",
+    "lang": "typescript",
+    "chapter_file": "chapter-001.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单1-1_ 根组件 App，三角图的组件顶点.ts",
+    "source": "lab/ch01/triangle-demo/src/app/app.ts"
+  },
+  {
+    "title": "代码清单1-2: 根组件模板，三角图的模板顶点",
+    "lang": "html",
+    "chapter_file": "chapter-001.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单1-2_ 根组件模板，三角图的模板顶点.html",
+    "source": "lab/ch01/triangle-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单1-3: 计数服务，三角图的服务顶点",
+    "lang": "typescript",
+    "chapter_file": "chapter-001.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单1-3_ 计数服务，三角图的服务顶点.ts",
+    "source": "lab/ch01/triangle-demo/src/app/counter.service.ts"
+  },
+  {
+    "title": "代码清单1-4: 启动 triangle-demo",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单1-4_ 启动 triangle-demo.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: 结构化类型的赋值兼容（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单2-1_ 结构化类型的赋值兼容（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: PageResult 的两种类型实参（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单2-2_ PageResult 的两种类型实参（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: @Component 元数据写法（示意片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单2-3_ @Component 元数据写法（示意片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: typeof 与 in 的收窄写法（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单2-4_ typeof 与 in 的收窄写法（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 部门接口",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单2-5_ 部门接口.ts",
+    "source": "lab/ch02/typed-model/src/app/models/department.ts"
+  },
+  {
+    "title": "代码清单2-6: 员工接口，部门字段可空",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单2-6_ 员工接口，部门字段可空.ts",
+    "source": "lab/ch02/typed-model/src/app/models/employee.ts"
+  },
+  {
+    "title": "代码清单2-7: 分页结果泛型接口",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单2-7_ 分页结果泛型接口.ts",
+    "source": "lab/ch02/typed-model/src/app/models/page-result.ts"
+  },
+  {
+    "title": "代码清单2-8: 带类型的组件数据模型草稿",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 176,
+    "extracted_file": "src\\代码清单2-8_ 带类型的组件数据模型草稿.ts",
+    "source": "lab/ch02/typed-model/src/app/employee-card.ts"
+  },
+  {
+    "title": "代码清单2-9: 组件模板，用 @if 保护可空字段",
+    "lang": "html",
+    "chapter_file": "chapter-002.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单2-9_ 组件模板，用 @if 保护可空字段.html",
+    "source": "lab/ch02/typed-model/src/app/employee-card.html"
+  },
+  {
+    "title": "代码清单2-10: 严格模式编译验证",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 218,
+    "extracted_file": "src\\代码清单2-10_ 严格模式编译验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: 初始化 Angular 22 项目",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单3-1_ 初始化 Angular 22 项目.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: 应用启动入口",
+    "lang": "typescript",
+    "chapter_file": "chapter-003.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单3-2_ 应用启动入口.ts",
+    "source": "lab/ch03/angular-book-demo/src/main.ts"
+  },
+  {
+    "title": "代码清单3-3: 应用运行时启动配置",
+    "lang": "typescript",
+    "chapter_file": "chapter-003.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单3-3_ 应用运行时启动配置.ts",
+    "source": "lab/ch03/angular-book-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单3-4: angular.json 关键字段节选",
+    "lang": "json",
+    "chapter_file": "chapter-003.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单3-4_ angular.json 关键字段节选.json",
+    "source": "lab/ch03/angular-book-demo/angular.json"
+  },
+  {
+    "title": "代码清单3-5: 生成页面组件",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 180,
+    "extracted_file": "src\\代码清单3-5_ 生成页面组件.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-6: 生成服务",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 184,
+    "extracted_file": "src\\代码清单3-6_ 生成服务.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-7: 挂载懒加载路由",
+    "lang": "typescript",
+    "chapter_file": "chapter-003.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单3-7_ 挂载懒加载路由.ts",
+    "source": "lab/ch03/angular-book-demo/src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单3-8: 启动开发服务器",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单3-8_ 启动开发服务器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-9: 生产构建",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单3-9_ 生产构建.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: 插值与属性绑定（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-004.md",
+    "line": 40,
+    "extracted_file": "src\\代码清单4-1_ 插值与属性绑定（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: 事件绑定（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-004.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单4-2_ 事件绑定（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: 卡片列表的内置控制流（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-004.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单4-3_ 卡片列表的内置控制流（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 顶栏组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单4-4_ 顶栏组件.ts",
+    "source": "lab/ch04/page-shell/src/app/header-bar/header-bar.ts"
+  },
+  {
+    "title": "代码清单4-5: 卡片列表组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单4-5_ 卡片列表组件.ts",
+    "source": "lab/ch04/page-shell/src/app/card-list/card-list.ts"
+  },
+  {
+    "title": "代码清单4-6: 状态条组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单4-6_ 状态条组件.ts",
+    "source": "lab/ch04/page-shell/src/app/status-bar/status-bar.ts"
+  },
+  {
+    "title": "代码清单4-7: 父组件，imports 导入 3 个子组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-004.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单4-7_ 父组件，imports 导入 3 个子组件.ts",
+    "source": "lab/ch04/page-shell/src/app/app.ts"
+  },
+  {
+    "title": "代码清单4-8: 父组件模板，选择器标签摆放子组件",
+    "lang": "html",
+    "chapter_file": "chapter-004.md",
+    "line": 196,
+    "extracted_file": "src\\代码清单4-8_ 父组件模板，选择器标签摆放子组件.html",
+    "source": "lab/ch04/page-shell/src/app/app.html"
+  },
+  {
+    "title": "代码清单5-1: input() 的三种声明形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单5-1_ input() 的三种声明形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: 由输入派生过滤关键字（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单5-2_ 由输入派生过滤关键字（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单5-3: output() 的事件声明与发射（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单5-3_ output() 的事件声明与发射（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单5-4: model() 的读写与更新（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单5-4_ model() 的读写与更新（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单5-5: 搜索框子组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单5-5_ 搜索框子组件.ts",
+    "source": "lab/ch05/search-box/src/app/search-box/search-box.ts"
+  },
+  {
+    "title": "代码清单5-6: 搜索框子组件模板",
+    "lang": "html",
+    "chapter_file": "chapter-005.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单5-6_ 搜索框子组件模板.html",
+    "source": "lab/ch05/search-box/src/app/search-box/search-box.html"
+  },
+  {
+    "title": "代码清单5-7: 父组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-005.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单5-7_ 父组件.ts",
+    "source": "lab/ch05/search-box/src/app/app.ts"
+  },
+  {
+    "title": "代码清单5-8: 父组件模板，双向绑定与事件回传同行",
+    "lang": "html",
+    "chapter_file": "chapter-005.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单5-8_ 父组件模板，双向绑定与事件回传同行.html",
+    "source": "lab/ch05/search-box/src/app/app.html"
+  },
+  {
+    "title": "代码清单6-1: 模板引用变量取值（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-006.md",
+    "line": 35,
+    "extracted_file": "src\\代码清单6-1_ 模板引用变量取值（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: 筛选条件对象（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-006.md",
+    "line": 54,
+    "extracted_file": "src\\代码清单6-2_ 筛选条件对象（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: 输入框与下拉框的双向绑定（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-006.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单6-3_ 输入框与下拉框的双向绑定（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 结果列表与空态（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-006.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单6-4_ 结果列表与空态（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: 必填提示（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-006.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单6-5_ 必填提示（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单6-6: 提交守卫（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-006.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单6-6_ 提交守卫（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单6-7: 设备数据 mock-items.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-006.md",
+    "line": 130,
+    "extracted_file": "src\\代码清单6-7_ 设备数据 mock-items.ts.ts",
+    "source": "lab/ch06/filter-form/src/app/filter-form/mock-items.ts"
+  },
+  {
+    "title": "代码清单6-8: 筛选表单组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-006.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单6-8_ 筛选表单组件.ts",
+    "source": "lab/ch06/filter-form/src/app/filter-form/filter-form.ts"
+  },
+  {
+    "title": "代码清单6-9: 筛选表单模板",
+    "lang": "html",
+    "chapter_file": "chapter-006.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单6-9_ 筛选表单模板.html",
+    "source": "lab/ch06/filter-form/src/app/filter-form/filter-form.html"
+  },
+  {
+    "title": "代码清单7-1: 安装 Material 与 CDK",
+    "lang": "bash",
+    "chapter_file": "chapter-007.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单7-1_ 安装 Material 与 CDK.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: 全局主题配置 styles.scss",
+    "lang": "scss",
+    "chapter_file": "chapter-007.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单7-2_ 全局主题配置 styles.scss.txt",
+    "source": "lab/ch07/material-page/src/styles.scss"
+  },
+  {
+    "title": "代码清单7-3: 导航栏组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单7-3_ 导航栏组件.ts",
+    "source": "lab/ch07/material-page/src/app/nav-bar/nav-bar.ts"
+  },
+  {
+    "title": "代码清单7-4: 导航栏模板",
+    "lang": "html",
+    "chapter_file": "chapter-007.md",
+    "line": 87,
+    "extracted_file": "src\\代码清单7-4_ 导航栏模板.html",
+    "source": "lab/ch07/material-page/src/app/nav-bar/nav-bar.html"
+  },
+  {
+    "title": "代码清单7-5: 信息卡组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单7-5_ 信息卡组件.ts",
+    "source": "lab/ch07/material-page/src/app/info-card/info-card.ts"
+  },
+  {
+    "title": "代码清单7-6: 信息卡模板",
+    "lang": "html",
+    "chapter_file": "chapter-007.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单7-6_ 信息卡模板.html",
+    "source": "lab/ch07/material-page/src/app/info-card/info-card.html"
+  },
+  {
+    "title": "代码清单7-7: 数据表格组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 121,
+    "extracted_file": "src\\代码清单7-7_ 数据表格组件.ts",
+    "source": "lab/ch07/material-page/src/app/data-table/data-table.ts"
+  },
+  {
+    "title": "代码清单7-8: 数据表格模板",
+    "lang": "html",
+    "chapter_file": "chapter-007.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单7-8_ 数据表格模板.html",
+    "source": "lab/ch07/material-page/src/app/data-table/data-table.html"
+  },
+  {
+    "title": "代码清单7-9: 虚拟滚动列表组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-007.md",
+    "line": 180,
+    "extracted_file": "src\\代码清单7-9_ 虚拟滚动列表组件.ts",
+    "source": "lab/ch07/material-page/src/app/cdk-example/cdk-example.ts"
+  },
+  {
+    "title": "代码清单7-10: 虚拟滚动列表模板",
+    "lang": "html",
+    "chapter_file": "chapter-007.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单7-10_ 虚拟滚动列表模板.html",
+    "source": "lab/ch07/material-page/src/app/cdk-example/cdk-example.html"
+  },
+  {
+    "title": "代码清单8-1: 重写前的列表页模板片段（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-008.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单8-1_ 重写前的列表页模板片段（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单8-2: 重写后的列表页模板片段（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-008.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单8-2_ 重写后的列表页模板片段（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单8-3: 新旧控制流对照（讲解片段，旧写法仅作迁移对照）",
+    "lang": "html",
+    "chapter_file": "chapter-008.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单8-3_ 新旧控制流对照（讲解片段，旧写法仅作迁移对照）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单8-4: 图表区的 @defer 延迟块（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-008.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单8-4_ 图表区的 @defer 延迟块（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单8-5: 列表页组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-008.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单8-5_ 列表页组件.ts",
+    "source": "lab/ch08/defer-list/src/app/list-page/list-page.ts"
+  },
+  {
+    "title": "代码清单8-6: 列表页模板",
+    "lang": "html",
+    "chapter_file": "chapter-008.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单8-6_ 列表页模板.html",
+    "source": "lab/ch08/defer-list/src/app/list-page/list-page.html"
+  },
+  {
+    "title": "代码清单8-7: 图表组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-008.md",
+    "line": 242,
+    "extracted_file": "src\\代码清单8-7_ 图表组件.ts",
+    "source": "lab/ch08/defer-list/src/app/chart-panel/chart-panel.ts"
+  },
+  {
+    "title": "代码清单8-8: 构建体积采集脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单8-8_ 构建体积采集脚本.sh",
+    "source": "lab/ch08/defer-list/build-size-log.sh"
+  },
+  {
+    "title": "代码清单9-1: 改造前的计数组件（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单9-1_ 改造前的计数组件（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: signal 的创建、读取与写入（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单9-2_ signal 的创建、读取与写入（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: computed 派生统计（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单9-3_ computed 派生统计（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: effect 写入 localStorage（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单9-4_ effect 写入 localStorage（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-5: effect 异步读取陷阱形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单9-5_ effect 异步读取陷阱形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-6: untracked 对照形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单9-6_ untracked 对照形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单9-7: 计数页组件（signal 版）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单9-7_ 计数页组件（signal 版）.ts",
+    "source": "lab/ch09/signal-counter/src/app/counter-signal/counter-signal.ts"
+  },
+  {
+    "title": "代码清单9-8: 计数页模板（signal 版）",
+    "lang": "html",
+    "chapter_file": "chapter-009.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单9-8_ 计数页模板（signal 版）.html",
+    "source": "lab/ch09/signal-counter/src/app/counter-signal/counter-signal.html"
+  },
+  {
+    "title": "代码清单9-9: 改造前的计数页组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 245,
+    "extracted_file": "src\\代码清单9-9_ 改造前的计数页组件.ts",
+    "source": "lab/ch09/signal-counter/src/app/counter-legacy/counter-legacy.ts"
+  },
+  {
+    "title": "代码清单9-10: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-009.md",
+    "line": 286,
+    "extracted_file": "src\\代码清单9-10_ 页面装配（app.ts）.ts",
+    "source": "lab/ch09/signal-counter/src/app/app.ts"
+  },
+  {
+    "title": "代码清单10-1: 普通 signal 保存选中项的残留形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 22,
+    "extracted_file": "src\\代码清单10-1_ 普通 signal 保存选中项的残留形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: linkedSignal 计算式形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单10-2_ linkedSignal 计算式形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: source 与 computation 显式形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单10-3_ source 与 computation 显式形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单10-4: toSignal 桥接 Observable 数据源（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单10-4_ toSignal 桥接 Observable 数据源（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单10-5: 筛选列表页组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单10-5_ 筛选列表页组件.ts",
+    "source": "lab/ch10/linked-list/src/app/item-list/item-list.ts"
+  },
+  {
+    "title": "代码清单10-6: 筛选列表页模板",
+    "lang": "html",
+    "chapter_file": "chapter-010.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单10-6_ 筛选列表页模板.html",
+    "source": "lab/ch10/linked-list/src/app/item-list/item-list.html"
+  },
+  {
+    "title": "代码清单10-7: Observable 数据源服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单10-7_ Observable 数据源服务.ts",
+    "source": "lab/ch10/linked-list/src/app/mock-data.service.ts"
+  },
+  {
+    "title": "代码清单10-8: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-010.md",
+    "line": 205,
+    "extracted_file": "src\\代码清单10-8_ 页面装配（app.ts）.ts",
+    "source": "lab/ch10/linked-list/src/app/app.ts"
+  },
+  {
+    "title": "代码清单11-1: 同一服务依赖的两种获取写法（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 30,
+    "extracted_file": "src\\代码清单11-1_ 同一服务依赖的两种获取写法（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: functional 守卫与工厂函数中的 inject()（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单11-2_ functional 守卫与工厂函数中的 inject()（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: @Service() 与 @Injectable() 的声明形态对照（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单11-3_ @Service() 与 @Injectable() 的声明形态对照（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: 三级 provider 的挂载位置（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单11-4_ 三级 provider 的挂载位置（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 注入令牌与可选依赖（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单11-5_ 注入令牌与可选依赖（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: 组件级 provider 覆盖默认配置（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单11-6_ 组件级 provider 覆盖默认配置（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-7: injectAsync() 的调用形态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单11-7_ injectAsync() 的调用形态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单11-8: 根级配置服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单11-8_ 根级配置服务.ts",
+    "source": "lab/ch11/di-three-tier/src/app/core/config.service.ts"
+  },
+  {
+    "title": "代码清单11-9: 功能级报表服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 300,
+    "extracted_file": "src\\代码清单11-9_ 功能级报表服务.ts",
+    "source": "lab/ch11/di-three-tier/src/app/features/report/report-store.ts"
+  },
+  {
+    "title": "代码清单11-10: 功能级 provider 的路由挂载",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 320,
+    "extracted_file": "src\\代码清单11-10_ 功能级 provider 的路由挂载.ts",
+    "source": "lab/ch11/di-three-tier/src/app/features/report/report.routes.ts"
+  },
+  {
+    "title": "代码清单11-11: 组件级私有服务与工具条组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 338,
+    "extracted_file": "src\\代码清单11-11_ 组件级私有服务与工具条组件.ts",
+    "source": "lab/ch11/di-three-tier/src/app/shared/report-toolbar/report-toolbar.ts"
+  },
+  {
+    "title": "代码清单11-12: TestBed 替换验证",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 366,
+    "extracted_file": "src\\代码清单11-12_ TestBed 替换验证.ts",
+    "source": "lab/ch11/di-three-tier/src/app/shared/report-toolbar/report-toolbar.spec.ts"
+  },
+  {
+    "title": "代码清单11-13: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-011.md",
+    "line": 400,
+    "extracted_file": "src\\代码清单11-13_ 页面装配（app.ts）.ts",
+    "source": "lab/ch11/di-three-tier/src/app/app.ts"
+  },
+  {
+    "title": "代码清单12-1: 抖动的列表组件（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 28,
+    "extracted_file": "src\\代码清单12-1_ 抖动的列表组件（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单12-2: OnPush 信号驱动的列表组件（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单12-2_ OnPush 信号驱动的列表组件（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单12-3: 模板读信号的列表模板（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-012.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单12-3_ 模板读信号的列表模板（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单12-4: 信号更新后的视图刷新验证（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 158,
+    "extracted_file": "src\\代码清单12-4_ 信号更新后的视图刷新验证（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单12-5: 重绘计数服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单12-5_ 重绘计数服务.ts",
+    "source": "lab/ch12/onpush-zoneless/src/app/cd-counter.service.ts"
+  },
+  {
+    "title": "代码清单12-6: 改造前的抖动列表组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 249,
+    "extracted_file": "src\\代码清单12-6_ 改造前的抖动列表组件.ts",
+    "source": "lab/ch12/onpush-zoneless/src/app/list-jitter/list-jitter.ts"
+  },
+  {
+    "title": "代码清单12-7: 改造后的 OnPush 信号列表组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 297,
+    "extracted_file": "src\\代码清单12-7_ 改造后的 OnPush 信号列表组件.ts",
+    "source": "lab/ch12/onpush-zoneless/src/app/list-onpush/list-onpush.ts"
+  },
+  {
+    "title": "代码清单12-8: 改造后列表模板",
+    "lang": "html",
+    "chapter_file": "chapter-012.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单12-8_ 改造后列表模板.html",
+    "source": "lab/ch12/onpush-zoneless/src/app/list-onpush/list-onpush.html"
+  },
+  {
+    "title": "代码清单12-9: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-012.md",
+    "line": 359,
+    "extracted_file": "src\\代码清单12-9_ 页面装配（app.ts）.ts",
+    "source": "lab/ch12/onpush-zoneless/src/app/app.ts"
+  },
+  {
+    "title": "代码清单13-1: 修复前的图表组件（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单13-1_ 修复前的图表组件（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: viewChild 取图表容器（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单13-2_ viewChild 取图表容器（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-3: contentChild 查询投影内容（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单13-3_ contentChild 查询投影内容（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-4: afterRenderEffect 四阶段注册（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单13-4_ afterRenderEffect 四阶段注册（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-5: 原生 Canvas 2D 绘制与阶段分工（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单13-5_ 原生 Canvas 2D 绘制与阶段分工（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-6: 销毁清理的两条路径（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单13-6_ 销毁清理的两条路径（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单13-7: 图表面板组件（查询与渲染后初始化）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单13-7_ 图表面板组件（查询与渲染后初始化）.ts",
+    "source": "lab/ch13/chart-lifecycle/src/app/chart-panel/chart-panel.ts"
+  },
+  {
+    "title": "代码清单13-8: 图表面板模板",
+    "lang": "html",
+    "chapter_file": "chapter-013.md",
+    "line": 333,
+    "extracted_file": "src\\代码清单13-8_ 图表面板模板.html",
+    "source": "lab/ch13/chart-lifecycle/src/app/chart-panel/chart-panel.html"
+  },
+  {
+    "title": "代码清单13-9: 图表面板样式",
+    "lang": "css",
+    "chapter_file": "chapter-013.md",
+    "line": 344,
+    "extracted_file": "src\\代码清单13-9_ 图表面板样式.css",
+    "source": "lab/ch13/chart-lifecycle/src/app/chart-panel/chart-panel.css"
+  },
+  {
+    "title": "代码清单13-10: 生命周期行为验证",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 360,
+    "extracted_file": "src\\代码清单13-10_ 生命周期行为验证.ts",
+    "source": "lab/ch13/chart-lifecycle/src/app/chart-panel/chart-panel.spec.ts"
+  },
+  {
+    "title": "代码清单13-11: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-013.md",
+    "line": 404,
+    "extracted_file": "src\\代码清单13-11_ 页面装配（app.ts）.ts",
+    "source": "lab/ch13/chart-lifecycle/src/app/app.ts"
+  },
+  {
+    "title": "代码清单14-1: tsconfig.json 显式声明 strictTemplates（讲解片段）",
+    "lang": "json",
+    "chapter_file": "chapter-014.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单14-1_ tsconfig.json 显式声明 strictTemplates（讲解片段）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 错误一修复前（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-014.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单14-2_ 错误一修复前（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: 错误一修复后（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-014.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单14-3_ 错误一修复后（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 错误二场景组件（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-014.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单14-4_ 错误二场景组件（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: 错误二修复写法（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-014.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单14-5_ 错误二修复写法（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: 错误三修复前（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-014.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单14-6_ 错误三修复前（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: 错误三修复后（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-014.md",
+    "line": 167,
+    "extracted_file": "src\\代码清单14-7_ 错误三修复后（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单14-8: 类型守卫与严格类型输入（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-014.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单14-8_ 类型守卫与严格类型输入（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单14-9: 工程的 tsconfig.json",
+    "lang": "json",
+    "chapter_file": "chapter-014.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单14-9_ 工程的 tsconfig.json.json",
+    "source": null
+  },
+  {
+    "title": "代码清单14-10: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-014.md",
+    "line": 241,
+    "extracted_file": "src\\代码清单14-10_ 页面装配（app.ts）.ts",
+    "source": "lab/ch14/strict-templates/src/app/app.ts"
+  },
+  {
+    "title": "代码清单15-1: 内容投影的槽位（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-015.md",
+    "line": 36,
+    "extracted_file": "src\\代码清单15-1_ 内容投影的槽位（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: DialogShell 组件类（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 56,
+    "extracted_file": "src\\代码清单15-2_ DialogShell 组件类（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: DialogShell 模板（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-015.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单15-3_ DialogShell 模板（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: 父组件调用 DialogShell（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单15-4_ 父组件调用 DialogShell（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: DataTableShell 组件类（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单15-5_ DataTableShell 组件类（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单15-6: DataTableShell 模板（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-015.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单15-6_ DataTableShell 模板（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单15-7: DialogShell 组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 269,
+    "extracted_file": "src\\代码清单15-7_ DialogShell 组件.ts",
+    "source": "lab/ch15/component-patterns/src/app/shared/dialog-shell/dialog-shell.ts"
+  },
+  {
+    "title": "代码清单15-8: DialogShell 模板",
+    "lang": "html",
+    "chapter_file": "chapter-015.md",
+    "line": 313,
+    "extracted_file": "src\\代码清单15-8_ DialogShell 模板.html",
+    "source": "lab/ch15/component-patterns/src/app/shared/dialog-shell/dialog-shell.html"
+  },
+  {
+    "title": "代码清单15-9: DataTableShell 组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 334,
+    "extracted_file": "src\\代码清单15-9_ DataTableShell 组件.ts",
+    "source": "lab/ch15/component-patterns/src/app/shared/data-table-shell/data-table-shell.ts"
+  },
+  {
+    "title": "代码清单15-10: 页面装配（app.ts）",
+    "lang": "typescript",
+    "chapter_file": "chapter-015.md",
+    "line": 363,
+    "extracted_file": "src\\代码清单15-10_ 页面装配（app.ts）.ts",
+    "source": "lab/ch15/component-patterns/src/app/app.ts"
+  },
+  {
+    "title": "代码清单16-1: form() 建立注册表单模型（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单16-1_ form() 建立注册表单模型（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: [formField] 把字段绑到输入控件（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单16-2_ [formField] 把字段绑到输入控件（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: schema 挂内置校验规则（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 50,
+    "extracted_file": "src\\代码清单16-3_ schema 挂内置校验规则（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 错误回显与提交按钮（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单16-4_ 错误回显与提交按钮（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: hidden() 条件字段（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单16-5_ hidden() 条件字段（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-6: 按隐藏态决定渲染（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单16-6_ 按隐藏态决定渲染（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单16-7: validateHttp 异步校验（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单16-7_ validateHttp 异步校验（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-8: 校验中状态提示（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单16-8_ 校验中状态提示（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单16-9: submission 选项（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单16-9_ submission 选项（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单16-10: FormRoot 接管提交事件（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单16-10_ FormRoot 接管提交事件（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单16-11: 注册表单组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单16-11_ 注册表单组件.ts",
+    "source": "lab/ch16/signal-forms-demo/src/app/register-form/register-form.ts"
+  },
+  {
+    "title": "代码清单16-12: 注册表单模板",
+    "lang": "html",
+    "chapter_file": "chapter-016.md",
+    "line": 263,
+    "extracted_file": "src\\代码清单16-12_ 注册表单模板.html",
+    "source": "lab/ch16/signal-forms-demo/src/app/register-form/register-form.html"
+  },
+  {
+    "title": "代码清单16-13: mock 接口与数据",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 318,
+    "extracted_file": "src\\代码清单16-13_ mock 接口与数据.ts",
+    "source": "lab/ch16/signal-forms-demo/src/app/register-form/mock-users.ts"
+  },
+  {
+    "title": "代码清单16-14: mock 拦截器",
+    "lang": "typescript",
+    "chapter_file": "chapter-016.md",
+    "line": 355,
+    "extracted_file": "src\\代码清单16-14_ mock 拦截器.ts",
+    "source": "lab/ch16/signal-forms-demo/src/app/register-form/mock-api.interceptor.ts"
+  },
+  {
+    "title": "代码清单17-1: 三角色路由表骨架（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单17-1_ 三角色路由表骨架（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: provideRouter 装配（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单17-2_ provideRouter 装配（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 懒加载两种写法（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单17-3_ 懒加载两种写法（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: 嵌套子路由与路由参数（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单17-4_ 嵌套子路由与路由参数（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: withComponentInputBinding 装配（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 81,
+    "extracted_file": "src\\代码清单17-5_ withComponentInputBinding 装配（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-6: 组件以 input() 接收路由参数（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单17-6_ 组件以 input() 接收路由参数（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-7: authGuard 登录守卫（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 101,
+    "extracted_file": "src\\代码清单17-7_ authGuard 登录守卫（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-8: 守卫挂载（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单17-8_ 守卫挂载（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-9: roleGuard 角色守卫工厂（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单17-9_ roleGuard 角色守卫工厂（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-10: projectResolver（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单17-10_ projectResolver（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-11: resolve 挂载（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单17-11_ resolve 挂载（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-12: 组件以 input() 接收预取数据（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单17-12_ 组件以 input() 接收预取数据（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单17-13: 路由表 app.routes.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单17-13_ 路由表 app.routes.ts.ts",
+    "source": "lab/ch17/router-demo/src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单17-14: authGuard",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单17-14_ authGuard.ts",
+    "source": "lab/ch17/router-demo/src/app/guards/auth.guard.ts"
+  },
+  {
+    "title": "代码清单17-15: roleGuard",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单17-15_ roleGuard.ts",
+    "source": "lab/ch17/router-demo/src/app/guards/role.guard.ts"
+  },
+  {
+    "title": "代码清单17-16: projectResolver",
+    "lang": "typescript",
+    "chapter_file": "chapter-017.md",
+    "line": 243,
+    "extracted_file": "src\\代码清单17-16_ projectResolver.ts",
+    "source": "lab/ch17/router-demo/src/app/resolvers/project.resolver.ts"
+  },
+  {
+    "title": "代码清单18-1: provideHttpClient 装配（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单18-1_ provideHttpClient 装配（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2: authInterceptor 鉴权拦截器（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单18-2_ authInterceptor 鉴权拦截器（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: httpResource() 查询契约列表（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 54,
+    "extracted_file": "src\\代码清单18-3_ httpResource() 查询契约列表（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单18-4: 四态消费模板（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-018.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单18-4_ 四态消费模板（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单18-5: errorInterceptor 错误映射（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单18-5_ errorInterceptor 错误映射（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单18-6: GlobalErrorHandler（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单18-6_ GlobalErrorHandler（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单18-7: 错误提示、重试与空态（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-018.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单18-7_ 错误提示、重试与空态（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单18-8: auth.interceptor.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单18-8_ auth.interceptor.ts.ts",
+    "source": "lab/ch18/http-resource-demo/src/app/core/interceptors/auth.interceptor.ts"
+  },
+  {
+    "title": "代码清单18-9: error.interceptor.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 181,
+    "extracted_file": "src\\代码清单18-9_ error.interceptor.ts.ts",
+    "source": "lab/ch18/http-resource-demo/src/app/core/interceptors/error.interceptor.ts"
+  },
+  {
+    "title": "代码清单18-10: contracts-page.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-018.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单18-10_ contracts-page.ts.ts",
+    "source": "lab/ch18/http-resource-demo/src/app/features/contracts/contracts-page.ts"
+  },
+  {
+    "title": "代码清单18-11: contracts-page.html",
+    "lang": "html",
+    "chapter_file": "chapter-018.md",
+    "line": 223,
+    "extracted_file": "src\\代码清单18-11_ contracts-page.html.html",
+    "source": "lab/ch18/http-resource-demo/src/app/features/contracts/contracts-page.html"
+  },
+  {
+    "title": "代码清单19-1: FilterStore 本地筛选状态（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单19-1_ FilterStore 本地筛选状态（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: provideTanStackQuery 装配（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单19-2_ provideTanStackQuery 装配（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: injectQuery 契约列表查询（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单19-3_ injectQuery 契约列表查询（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: 查询三态模板（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-019.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单19-4_ 查询三态模板（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: injectMutation 新增合同并失效列表（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单19-5_ injectMutation 新增合同并失效列表（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单19-6: 乐观更新的回滚骨架（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 121,
+    "extracted_file": "src\\代码清单19-6_ 乐观更新的回滚骨架（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单19-7: app.config.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 161,
+    "extracted_file": "src\\代码清单19-7_ app.config.ts.ts",
+    "source": "lab/ch19/state-query-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单19-8: filter.store.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单19-8_ filter.store.ts.ts",
+    "source": "lab/ch19/state-query-demo/src/app/state/filter.store.ts"
+  },
+  {
+    "title": "代码清单19-9: contracts-page.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-019.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单19-9_ contracts-page.ts.ts",
+    "source": "lab/ch19/state-query-demo/src/app/features/contracts/contracts-page.ts"
+  },
+  {
+    "title": "代码清单19-10: contracts-page.html",
+    "lang": "html",
+    "chapter_file": "chapter-019.md",
+    "line": 235,
+    "extracted_file": "src\\代码清单19-10_ contracts-page.html.html",
+    "source": "lab/ch19/state-query-demo/src/app/features/contracts/contracts-page.html"
+  },
+  {
+    "title": "代码清单20-1: Signal Forms 最小示例（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单20-1_ Signal Forms 最小示例（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: @Service() 最小示例（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单20-2_ @Service() 最小示例（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: injectAsync() 最小示例（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单20-3_ injectAsync() 最小示例（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单20-4: 对话框壳与 ARIA 语义（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-020.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单20-4_ 对话框壳与 ARIA 语义（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单20-5: Agent Skills 清单文件形态（讲解片段）",
+    "lang": "json",
+    "chapter_file": "chapter-020.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单20-5_ Agent Skills 清单文件形态（讲解片段）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单20-6: WebMCP 工具注册形态（讲解片段）",
+    "lang": "json",
+    "chapter_file": "chapter-020.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单20-6_ WebMCP 工具注册形态（讲解片段）.json",
+    "source": null
+  },
+  {
+    "title": "代码清单20-7: app.routes.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单20-7_ app.routes.ts.ts",
+    "source": "lab/ch20/v22-features-demo/src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单20-8: signal-forms-page.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单20-8_ signal-forms-page.ts.ts",
+    "source": "lab/ch20/v22-features-demo/src/app/features/signal-forms/signal-forms-page.ts"
+  },
+  {
+    "title": "代码清单20-9: service-decorator-page.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-020.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单20-9_ service-decorator-page.ts.ts",
+    "source": "lab/ch20/v22-features-demo/src/app/features/service-decorator/service-decorator-page.ts"
+  },
+  {
+    "title": "代码清单21-1: 搜索防抖加请求取消组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-021.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单21-1_ 搜索防抖加请求取消组件.ts",
+    "source": "lab/ch21/rxjs-streams-demo/src/app/search/search-page.ts"
+  },
+  {
+    "title": "代码清单21-2: mergeMap 写法对照（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-021.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单21-2_ mergeMap 写法对照（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: 搜索页模板的 AsyncPipe 展示",
+    "lang": "html",
+    "chapter_file": "chapter-021.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单21-3_ 搜索页模板的 AsyncPipe 展示.html",
+    "source": "lab/ch21/rxjs-streams-demo/src/app/search/search-page.html"
+  },
+  {
+    "title": "代码清单21-4: toSignal 展示同一份搜索流（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-021.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单21-4_ toSignal 展示同一份搜索流（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单21-5: TruncatePipe",
+    "lang": "typescript",
+    "chapter_file": "chapter-021.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单21-5_ TruncatePipe.ts",
+    "source": "lab/ch21/rxjs-streams-demo/src/app/pipes/truncate.pipe.ts"
+  },
+  {
+    "title": "代码清单21-6: TruncatePipe 单元测试",
+    "lang": "typescript",
+    "chapter_file": "chapter-021.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单21-6_ TruncatePipe 单元测试.ts",
+    "source": "lab/ch21/rxjs-streams-demo/src/app/pipes/truncate.pipe.spec.ts"
+  },
+  {
+    "title": "代码清单22-1: 基线与复测共用的构建统计命令",
+    "lang": "bash",
+    "chapter_file": "chapter-022.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单22-1_ 基线与复测共用的构建统计命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: 优化前的列表页组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-022.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单22-2_ 优化前的列表页组件.ts",
+    "source": "lab/ch22/perf-list-demo/src/app/list/list-page-before.ts"
+  },
+  {
+    "title": "代码清单22-3: 优化后的列表页组件（OnPush 加 signal）",
+    "lang": "typescript",
+    "chapter_file": "chapter-022.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单22-3_ 优化后的列表页组件（OnPush 加 signal）.ts",
+    "source": "lab/ch22/perf-list-demo/src/app/list/list-page-after.ts"
+  },
+  {
+    "title": "代码清单22-4: 统计图区块的 @defer 延迟块（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-022.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单22-4_ 统计图区块的 @defer 延迟块（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单22-5: 两种 track 写法对照（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-022.md",
+    "line": 178,
+    "extracted_file": "src\\代码清单22-5_ 两种 track 写法对照（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单22-6: 图片行的优化前后写法对照（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-022.md",
+    "line": 205,
+    "extracted_file": "src\\代码清单22-6_ 图片行的优化前后写法对照（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: test 目标配置（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-023.md",
+    "line": 38,
+    "extracted_file": "src\\代码清单23-1_ test 目标配置（节选）.json",
+    "source": "lab/ch23/vitest-testbed-demo/angular.json"
+  },
+  {
+    "title": "代码清单23-2: 测试相关脚本与依赖（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-023.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单23-2_ 测试相关脚本与依赖（节选）.json",
+    "source": "lab/ch23/vitest-testbed-demo/package.json"
+  },
+  {
+    "title": "代码清单23-3: 合同卡片组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单23-3_ 合同卡片组件.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/contract-card/contract-card.ts"
+  },
+  {
+    "title": "代码清单23-4: 组件单元测试",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单23-4_ 组件单元测试.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/contract-card/contract-card.spec.ts"
+  },
+  {
+    "title": "代码清单23-5: 认证服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单23-5_ 认证服务.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/auth.ts"
+  },
+  {
+    "title": "代码清单23-6: 登录链路测试",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单23-6_ 登录链路测试.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/auth.spec.ts"
+  },
+  {
+    "title": "代码清单23-7: 合同列表页组件",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 290,
+    "extracted_file": "src\\代码清单23-7_ 合同列表页组件.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/contracts-page.ts"
+  },
+  {
+    "title": "代码清单23-8: 列表与错误链路测试",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 357,
+    "extracted_file": "src\\代码清单23-8_ 列表与错误链路测试.ts",
+    "source": "lab/ch23/vitest-testbed-demo/src/app/contracts-page.spec.ts"
+  },
+  {
+    "title": "代码清单23-9: 本地一次性运行测试",
+    "lang": "bash",
+    "chapter_file": "chapter-023.md",
+    "line": 456,
+    "extracted_file": "src\\代码清单23-9_ 本地一次性运行测试.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单23-10: CI 工作流（节选）",
+    "lang": "yaml",
+    "chapter_file": "chapter-023.md",
+    "line": 464,
+    "extracted_file": "src\\代码清单23-10_ CI 工作流（节选）.yml",
+    "source": "lab/ch23/vitest-testbed-demo/.github/workflows/ci.yml"
+  },
+  {
+    "title": "代码清单24-1: 执行生产构建",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单24-1_ 执行生产构建.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: build 目标关键配置（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-024.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单24-2_ build 目标关键配置（节选）.json",
+    "source": "lab/ch24/build-deploy-demo/angular.json"
+  },
+  {
+    "title": "代码清单24-3: 构建并输出统计文件",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单24-3_ 构建并输出统计文件.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: 生成环境文件目录",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单24-4_ 生成环境文件目录.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 开发环境配置文件",
+    "lang": "typescript",
+    "chapter_file": "chapter-024.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单24-5_ 开发环境配置文件.ts",
+    "source": "lab/ch24/build-deploy-demo/src/environments/environment.ts"
+  },
+  {
+    "title": "代码清单24-6: 生产环境配置文件",
+    "lang": "typescript",
+    "chapter_file": "chapter-024.md",
+    "line": 98,
+    "extracted_file": "src\\代码清单24-6_ 生产环境配置文件.ts",
+    "source": "lab/ch24/build-deploy-demo/src/environments/environment.production.ts"
+  },
+  {
+    "title": "代码清单24-7: 构建期注入的服务",
+    "lang": "typescript",
+    "chapter_file": "chapter-024.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单24-7_ 构建期注入的服务.ts",
+    "source": "lab/ch24/build-deploy-demo/src/app/api-endpoint.ts"
+  },
+  {
+    "title": "代码清单24-8: 运行期配置文件",
+    "lang": "json",
+    "chapter_file": "chapter-024.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单24-8_ 运行期配置文件.json",
+    "source": "lab/ch24/build-deploy-demo/public/assets/config.json"
+  },
+  {
+    "title": "代码清单24-9: 运行期配置持有者",
+    "lang": "typescript",
+    "chapter_file": "chapter-024.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单24-9_ 运行期配置持有者.ts",
+    "source": "lab/ch24/build-deploy-demo/src/app/runtime-config.ts"
+  },
+  {
+    "title": "代码清单24-10: 启动时加载运行期配置",
+    "lang": "typescript",
+    "chapter_file": "chapter-024.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单24-10_ 启动时加载运行期配置.ts",
+    "source": "lab/ch24/build-deploy-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单24-11: 多阶段构建 Dockerfile",
+    "lang": "dockerfile",
+    "chapter_file": "chapter-024.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单24-11_ 多阶段构建 Dockerfile.dockerfile",
+    "source": "lab/ch24/build-deploy-demo/Dockerfile"
+  },
+  {
+    "title": "代码清单24-12: nginx 站点配置",
+    "lang": "nginx",
+    "chapter_file": "chapter-024.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单24-12_ nginx 站点配置.conf",
+    "source": "lab/ch24/build-deploy-demo/nginx.conf"
+  },
+  {
+    "title": "代码清单24-13: 构建镜像并启动容器",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 245,
+    "extracted_file": "src\\代码清单24-13_ 构建镜像并启动容器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-14: 无 Docker 时的替代验证",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单24-14_ 无 Docker 时的替代验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: 构建并请求静态托管的首屏",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单25-1_ 构建并请求静态托管的首屏.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-2: 静态托管的首屏 HTML（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-025.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单25-2_ 静态托管的首屏 HTML（节选）.html",
+    "source": "lab/ch25/ssr-demo/first-screen/csr-home.html"
+  },
+  {
+    "title": "代码清单25-3: SSR 服务的首屏 HTML（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-025.md",
+    "line": 35,
+    "extracted_file": "src\\代码清单25-3_ SSR 服务的首屏 HTML（节选）.html",
+    "source": "lab/ch25/ssr-demo/first-screen/ssr-home.html"
+  },
+  {
+    "title": "代码清单25-4: 创建带 SSR 的工程",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单25-4_ 创建带 SSR 的工程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-5: 服务端启动配置",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单25-5_ 服务端启动配置.ts",
+    "source": "lab/ch25/ssr-demo/src/app/app.config.server.ts"
+  },
+  {
+    "title": "代码清单25-6: build 目标新增的 SSR 配置（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-025.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单25-6_ build 目标新增的 SSR 配置（节选）.json",
+    "source": "lab/ch25/ssr-demo/angular.json"
+  },
+  {
+    "title": "代码清单25-7: 首页组件的信号数据",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 87,
+    "extracted_file": "src\\代码清单25-7_ 首页组件的信号数据.ts",
+    "source": "lab/ch25/ssr-demo/src/app/app.ts"
+  },
+  {
+    "title": "代码清单25-8: 页面模板（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-025.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单25-8_ 页面模板（节选）.html",
+    "source": "lab/ch25/ssr-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单25-9: 启动 SSR 服务并请求根路由",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单25-9_ 启动 SSR 服务并请求根路由.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-10: 静态预渲染配置（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-025.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单25-10_ 静态预渲染配置（节选）.json",
+    "source": "lab/ch25/ssr-demo/angular.json"
+  },
+  {
+    "title": "代码清单25-11: 按静态预渲染配置构建",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单25-11_ 按静态预渲染配置构建.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-12: 启用客户端 Hydration（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单25-12_ 启用客户端 Hydration（节选）.ts",
+    "source": "lab/ch25/ssr-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单25-13: 制造失配的时钟组件",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单25-13_ 制造失配的时钟组件.ts",
+    "source": "lab/ch25/ssr-demo/src/app/clock.ts"
+  },
+  {
+    "title": "代码清单25-14: 用 afterNextRender 在浏览器端渲染时间戳",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单25-14_ 用 afterNextRender 在浏览器端渲染时间戳.ts",
+    "source": "lab/ch25/ssr-demo/src/app/clock.ts"
+  },
+  {
+    "title": "代码清单25-15: 直接读取 window 的组件",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 207,
+    "extracted_file": "src\\代码清单25-15_ 直接读取 window 的组件.ts",
+    "source": "lab/ch25/ssr-demo/src/app/greeting.ts"
+  },
+  {
+    "title": "代码清单25-16: 用 isPlatformBrowser 保护（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-025.md",
+    "line": 223,
+    "extracted_file": "src\\代码清单25-16_ 用 isPlatformBrowser 保护（节选）.ts",
+    "source": "lab/ch25/ssr-demo/src/app/greeting.ts"
+  },
+  {
+    "title": "代码清单26-1: 创建工程并安装依赖",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单26-1_ 创建工程并安装依赖.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-2: 页面组件类",
+    "lang": "ts",
+    "chapter_file": "chapter-026.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单26-2_ 页面组件类.ts",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.ts"
+  },
+  {
+    "title": "代码清单26-3: i18n 属性标记的三处文案（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 76,
+    "extracted_file": "src\\代码清单26-3_ i18n 属性标记的三处文案（节选）.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单26-4: angular.json 的 i18n 区块（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-026.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单26-4_ angular.json 的 i18n 区块（节选）.json",
+    "source": "lab/ch26/i18n-a11y-demo/angular.json"
+  },
+  {
+    "title": "代码清单26-5: 抽取源语言文案",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 97,
+    "extracted_file": "src\\代码清单26-5_ 抽取源语言文案.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-6: messages.xlf（节选）",
+    "lang": "xml",
+    "chapter_file": "chapter-026.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单26-6_ messages.xlf（节选）.xml",
+    "source": "lab/ch26/i18n-a11y-demo/src/locale/messages.xlf"
+  },
+  {
+    "title": "代码清单26-7: messages.en-US.xlf（节选）",
+    "lang": "xml",
+    "chapter_file": "chapter-026.md",
+    "line": 111,
+    "extracted_file": "src\\代码清单26-7_ messages.en-US.xlf（节选）.xml",
+    "source": "lab/ch26/i18n-a11y-demo/src/locale/messages.en-US.xlf"
+  },
+  {
+    "title": "代码清单26-8: ICU 表达式（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单26-8_ ICU 表达式（节选）.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单26-9: 日期管道（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单26-9_ 日期管道（节选）.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单26-10: 按多语言配置构建",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 147,
+    "extracted_file": "src\\代码清单26-10_ 按多语言配置构建.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-11: 帮助对话框与焦点限制（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单26-11_ 帮助对话框与焦点限制（节选）.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单26-12: 无障碍整改前的三处模板",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单26-12_ 无障碍整改前的三处模板.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/a11y-before.html"
+  },
+  {
+    "title": "代码清单26-13: 无障碍整改后的三处模板（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-026.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单26-13_ 无障碍整改后的三处模板（节选）.html",
+    "source": "lab/ch26/i18n-a11y-demo/src/app/app.html"
+  },
+  {
+    "title": "代码清单27-1: 手写接口层基线",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单27-1_ 手写接口层基线.ts",
+    "source": "lab/ch27/orval-demo/src/app/core/api/contracts.api.ts"
+  },
+  {
+    "title": "代码清单27-2: 最小 OpenAPI 合约（节选）",
+    "lang": "yaml",
+    "chapter_file": "chapter-027.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单27-2_ 最小 OpenAPI 合约（节选）.yml",
+    "source": "lab/ch27/orval-demo/openapi.yaml"
+  },
+  {
+    "title": "代码清单27-3: 安装并运行 orval",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单27-3_ 安装并运行 orval.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-4: orval.config.ts",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单27-4_ orval.config.ts.ts",
+    "source": "lab/ch27/orval-demo/orval.config.ts"
+  },
+  {
+    "title": "代码清单27-6: 生成的合同服务（节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单27-6_ 生成的合同服务（节选）.ts",
+    "source": "lab/ch27/orval-demo/src/api/endpoints/contracts/contracts.service.ts"
+  },
+  {
+    "title": "代码清单27-7: app.config.ts 接入三条拦截器",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单27-7_ app.config.ts 接入三条拦截器.ts",
+    "source": "lab/ch27/orval-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单27-8: apiBaseUrlInterceptor",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 245,
+    "extracted_file": "src\\代码清单27-8_ apiBaseUrlInterceptor.ts",
+    "source": "lab/ch27/orval-demo/src/app/core/interceptors/api-base-url.interceptor.ts"
+  },
+  {
+    "title": "代码清单27-9: 重生成与验证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 277,
+    "extracted_file": "src\\代码清单27-9_ 重生成与验证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-10: httpResource 直调对照（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 311,
+    "extracted_file": "src\\代码清单27-10_ httpResource 直调对照（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单27-11: 生成服务取数（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-027.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单27-11_ 生成服务取数（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-1: 迁移前的 app.module.ts（节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单28-1_ 迁移前的 app.module.ts（节选）.ts",
+    "source": "lab/ch28/ngmodule-migration-demo/src/app/app.module.ts"
+  },
+  {
+    "title": "代码清单28-2: 版本阶梯的 ng update 命令链",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单28-2_ 版本阶梯的 ng update 命令链.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-3: standalone 与注入两个迁移器",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单28-3_ standalone 与注入两个迁移器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-4: 迁移后的 app.config.ts（阶段一，节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单28-4_ 迁移后的 app.config.ts（阶段一，节选）.ts",
+    "source": "lab/ch28/ngmodule-migration-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单28-5: 构造函数注入与 inject() 对照（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单28-5_ 构造函数注入与 inject() 对照（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-6: 控制流迁移器",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单28-6_ 控制流迁移器.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单28-7: 列表模板迁移前后对照（讲解片段）",
+    "lang": "html",
+    "chapter_file": "chapter-028.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单28-7_ 列表模板迁移前后对照（讲解片段）.html",
+    "source": null
+  },
+  {
+    "title": "代码清单28-8: Signal Forms 改写后的任务表单（节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单28-8_ Signal Forms 改写后的任务表单（节选）.ts",
+    "source": "lab/ch28/ngmodule-migration-demo/src/app/task-form/task-form.ts"
+  },
+  {
+    "title": "代码清单28-9: app.config.ts 试点 zoneless（节选）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单28-9_ app.config.ts 试点 zoneless（节选）.ts",
+    "source": "lab/ch28/ngmodule-migration-demo/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单28-10: 迁移后的 build 目标（节选）",
+    "lang": "json",
+    "chapter_file": "chapter-028.md",
+    "line": 166,
+    "extracted_file": "src\\代码清单28-10_ 迁移后的 build 目标（节选）.json",
+    "source": "lab/ch28/ngmodule-migration-demo/angular.json"
+  },
+  {
+    "title": "代码清单28-11: GET 查询的迁移前后对照（讲解片段）",
+    "lang": "typescript",
+    "chapter_file": "chapter-028.md",
+    "line": 191,
+    "extracted_file": "src\\代码清单28-11_ GET 查询的迁移前后对照（讲解片段）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-12: 收尾的三条命令",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单28-12_ 收尾的三条命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-1: 冻结 tag 取证命令",
+    "lang": "bash",
+    "chapter_file": "chapter-029.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单29-1_ 冻结 tag 取证命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-2: app.config.ts 的启动配置（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单29-2_ app.config.ts 的启动配置（节选）.ts",
+    "source": "code/lab-management-system-angular/src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单29-3: auth.guard.ts 的守卫函数（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单29-3_ auth.guard.ts 的守卫函数（节选）.ts",
+    "source": "code/lab-management-system-angular/src/app/auth.guard.ts"
+  },
+  {
+    "title": "代码清单29-4: 选租户换发的最小复刻",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单29-4_ 选租户换发的最小复刻.ts",
+    "source": "lab/ch29/lab-architecture-map/switch-tenant-minimal.ts"
+  },
+  {
+    "title": "代码清单29-5: tenant-switcher.ts 的切换方法（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-029.md",
+    "line": 192,
+    "extracted_file": "src\\代码清单29-5_ tenant-switcher.ts 的切换方法（节选）.ts",
+    "source": "code/lab-management-system-angular/src/app/app-shell/tenant-switcher.ts"
+  },
+  {
+    "title": "代码清单30-1: 案例仓路由表（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 16,
+    "extracted_file": "src\\代码清单30-1_ 案例仓路由表（节选）.ts",
+    "source": "src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单30-2: 案例仓登录守卫",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单30-2_ 案例仓登录守卫.ts",
+    "source": "src/app/auth.guard.ts"
+  },
+  {
+    "title": "代码清单30-3: 案例仓应用装配",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单30-3_ 案例仓应用装配.ts",
+    "source": "src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单30-4: 案例仓 SSO 授权码参数构造（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 118,
+    "extracted_file": "src\\代码清单30-4_ 案例仓 SSO 授权码参数构造（节选）.ts",
+    "source": "src/app/pages/login-page.ts"
+  },
+  {
+    "title": "代码清单30-5: 验证工程登录页（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单30-5_ 验证工程登录页（节选）.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/login/login-page.ts"
+  },
+  {
+    "title": "代码清单30-6: 验证工程 AuthStoreService（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 184,
+    "extracted_file": "src\\代码清单30-6_ 验证工程 AuthStoreService（节选）.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/auth-store.service.ts"
+  },
+  {
+    "title": "代码清单30-7: 验证工程双拦截器",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单30-7_ 验证工程双拦截器.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/interceptors.ts"
+  },
+  {
+    "title": "代码清单30-8: 验证工程双守卫",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 259,
+    "extracted_file": "src\\代码清单30-8_ 验证工程双守卫.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/guards.ts"
+  },
+  {
+    "title": "代码清单30-9: 案例仓租户切换器（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 282,
+    "extracted_file": "src\\代码清单30-9_ 案例仓租户切换器（节选）.ts",
+    "source": "src/app/app-shell/tenant-switcher.ts"
+  },
+  {
+    "title": "代码清单30-10: 验证工程切换租户与登出（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单30-10_ 验证工程切换租户与登出（节选）.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/auth-store.service.ts"
+  },
+  {
+    "title": "代码清单30-11: 案例仓侧边导航模板（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-030.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单30-11_ 案例仓侧边导航模板（节选）.html",
+    "source": "src/app/app-shell/sidebar-nav.html"
+  },
+  {
+    "title": "代码清单30-12: 验证工程菜单过滤（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 373,
+    "extracted_file": "src\\代码清单30-12_ 验证工程菜单过滤（节选）.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/shell/sidebar-nav.ts"
+  },
+  {
+    "title": "代码清单30-13: 验证工程按钮级权限指令",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 408,
+    "extracted_file": "src\\代码清单30-13_ 验证工程按钮级权限指令.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/permission.directive.ts"
+  },
+  {
+    "title": "代码清单30-14: 按钮级权限对照测试",
+    "lang": "ts",
+    "chapter_file": "chapter-030.md",
+    "line": 432,
+    "extracted_file": "src\\代码清单30-14_ 按钮级权限对照测试.ts",
+    "source": "lab/ch30/auth-tenant-rbac-demo/src/app/core/permission.directive.spec.ts"
+  },
+  {
+    "title": "代码清单30-15: 案例仓壳层用户区（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-030.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单30-15_ 案例仓壳层用户区（节选）.html",
+    "source": "src/app/app-shell/app-shell.html"
+  },
+  {
+    "title": "代码清单31-1: 案例仓业务页路由（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 16,
+    "extracted_file": "src\\代码清单31-1_ 案例仓业务页路由（节选）.ts",
+    "source": "src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单31-2: 合同列表的行与按钮标记（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单31-2_ 合同列表的行与按钮标记（节选）.ts",
+    "source": "src/app/features/contracts/contracts-list.ts"
+  },
+  {
+    "title": "代码清单31-3: 合同列表的状态信号与取数（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单31-3_ 合同列表的状态信号与取数（节选）.ts",
+    "source": "src/app/features/contracts/contracts-list.ts"
+  },
+  {
+    "title": "代码清单31-4: 合同弹窗的保存与失败提示（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单31-4_ 合同弹窗的保存与失败提示（节选）.ts",
+    "source": "src/app/features/contracts/contracts-list.ts"
+  },
+  {
+    "title": "代码清单31-5: 型号页薄包装组件（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 150,
+    "extracted_file": "src\\代码清单31-5_ 型号页薄包装组件（节选）.ts",
+    "source": "src/app/pages/models-page.ts"
+  },
+  {
+    "title": "代码清单31-6: 码表弹窗的保存（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单31-6_ 码表弹窗的保存（节选）.ts",
+    "source": "src/app/features/dicts/category-dict-list.ts"
+  },
+  {
+    "title": "代码清单31-7: 检测能力页的 fn-ID 映射（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单31-7_ 检测能力页的 fn-ID 映射（节选）.ts",
+    "source": "src/app/features/inspection-capability/inspection-capability-list.ts"
+  },
+  {
+    "title": "代码清单31-8: 参数与标准关联的切换保存（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单31-8_ 参数与标准关联的切换保存（节选）.ts",
+    "source": "src/app/features/inspection-capability/parameter-standard-link-dialog.ts"
+  },
+  {
+    "title": "代码清单31-9: 案例仓 orval 配置（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 283,
+    "extracted_file": "src\\代码清单31-9_ 案例仓 orval 配置（节选）.ts",
+    "source": "orval.config.ts"
+  },
+  {
+    "title": "代码清单31-10: rules 域前缀分流（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 313,
+    "extracted_file": "src\\代码清单31-10_ rules 域前缀分流（节选）.ts",
+    "source": "src/api/rules-dispatch.ts"
+  },
+  {
+    "title": "代码清单31-11: 合同表单的 form() 模型与 schema",
+    "lang": "ts",
+    "chapter_file": "chapter-031.md",
+    "line": 352,
+    "extracted_file": "src\\代码清单31-11_ 合同表单的 form() 模型与 schema.ts",
+    "source": "lab/ch31/crud-signal-forms-demo/src/app/contract-form.ts"
+  },
+  {
+    "title": "代码清单31-12: [formField] 绑定与错误回显",
+    "lang": "html",
+    "chapter_file": "chapter-031.md",
+    "line": 404,
+    "extracted_file": "src\\代码清单31-12_ [formField] 绑定与错误回显.html",
+    "source": "lab/ch31/crud-signal-forms-demo/src/app/contract-form.html"
+  },
+  {
+    "title": "代码清单31-13: 对照工程的校验命令",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 431,
+    "extracted_file": "src\\代码清单31-13_ 对照工程的校验命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-1: 流程阶段中文文案常量（全文）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 18,
+    "extracted_file": "src\\代码清单32-1_ 流程阶段中文文案常量（全文）.ts",
+    "source": "src/app/lib/flow-labels.ts"
+  },
+  {
+    "title": "代码清单32-2: 流程线七阶段的路由（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单32-2_ 流程线七阶段的路由（节选）.ts",
+    "source": "src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单32-3: 接样列表的行与按钮标记（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单32-3_ 接样列表的行与按钮标记（节选）.ts",
+    "source": "src/app/features/receipts/receipts-list.ts"
+  },
+  {
+    "title": "代码清单32-4: 接样提交的 act 调用与逐单回执（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单32-4_ 接样提交的 act 调用与逐单回执（节选）.ts",
+    "source": "src/app/features/receipts/receipts-list.ts"
+  },
+  {
+    "title": "代码清单32-5: 三态过滤的取数映射（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单32-5_ 三态过滤的取数映射（节选）.ts",
+    "source": "src/app/features/receipts/receipts-list.ts"
+  },
+  {
+    "title": "代码清单32-6: 任务分配页的行与按钮标记（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单32-6_ 任务分配页的行与按钮标记（节选）.ts",
+    "source": "src/app/features/task-assignment/task-assignment-list.ts"
+  },
+  {
+    "title": "代码清单32-7: 取消任务的实现（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单32-7_ 取消任务的实现（节选）.ts",
+    "source": "src/app/features/task-assignment/task-assignment-list.ts"
+  },
+  {
+    "title": "代码清单32-8: 安排弹窗保存按钮的禁用条件（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单32-8_ 安排弹窗保存按钮的禁用条件（节选）.ts",
+    "source": "src/app/features/task-assignment/task-assignment-list.ts"
+  },
+  {
+    "title": "代码清单32-9: 录入弹窗的前置条件与参数卡渲染（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 241,
+    "extracted_file": "src\\代码清单32-9_ 录入弹窗的前置条件与参数卡渲染（节选）.ts",
+    "source": "src/app/features/data-entry/data-entry.ts"
+  },
+  {
+    "title": "代码清单32-10: 参数界面模型注册表（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 272,
+    "extracted_file": "src\\代码清单32-10_ 参数界面模型注册表（节选）.ts",
+    "source": "src/app/features/data-entry/models/registry.ts"
+  },
+  {
+    "title": "代码清单32-11: 报告审核页的参数透传（全文）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 304,
+    "extracted_file": "src\\代码清单32-11_ 报告审核页的参数透传（全文）.ts",
+    "source": "src/app/pages/report-review-page.ts"
+  },
+  {
+    "title": "代码清单32-12: 退回映射与阶段 act 分派（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 338,
+    "extracted_file": "src\\代码清单32-12_ 退回映射与阶段 act 分派（节选）.ts",
+    "source": "src/app/features/reports/report-phase-page.ts"
+  },
+  {
+    "title": "代码清单32-13: 批次提交与逐单回执（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 367,
+    "extracted_file": "src\\代码清单32-13_ 批次提交与逐单回执（节选）.ts",
+    "source": "src/app/features/reports/report-phase-page.ts"
+  },
+  {
+    "title": "代码清单32-14: 流程历史时间线（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 407,
+    "extracted_file": "src\\代码清单32-14_ 流程历史时间线（节选）.ts",
+    "source": "src/app/features/receipts/receipt-detail.ts"
+  },
+  {
+    "title": "代码清单32-15: 时间线按时间倒序（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 441,
+    "extracted_file": "src\\代码清单32-15_ 时间线按时间倒序（节选）.ts",
+    "source": "src/app/features/receipts/receipt-detail.ts"
+  },
+  {
+    "title": "代码清单32-16: 七阶段状态枚举与迁移表",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 457,
+    "extracted_file": "src\\代码清单32-16_ 七阶段状态枚举与迁移表.ts",
+    "source": "lab/ch32/flow-engine-demo/src/app/flow-machine.ts"
+  },
+  {
+    "title": "代码清单32-17: 守卫函数与流转回执",
+    "lang": "ts",
+    "chapter_file": "chapter-032.md",
+    "line": 509,
+    "extracted_file": "src\\代码清单32-17_ 守卫函数与流转回执.ts",
+    "source": "lab/ch32/flow-engine-demo/src/app/flow-guards.ts"
+  },
+  {
+    "title": "代码清单32-18: 状态机规格测试命令",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 583,
+    "extracted_file": "src\\代码清单32-18_ 状态机规格测试命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-1: 汇总页的并行取数与失败分账（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-033.md",
+    "line": 20,
+    "extracted_file": "src\\代码清单33-1_ 汇总页的并行取数与失败分账（节选）.ts",
+    "source": "src/app/features/summary/summary-list.ts"
+  },
+  {
+    "title": "代码清单33-2: 复刻工程的汇总表组件",
+    "lang": "ts",
+    "chapter_file": "chapter-033.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单33-2_ 复刻工程的汇总表组件.ts",
+    "source": "lab/ch33/summary-delivery-check/src/app/summary-table.ts"
+  },
+  {
+    "title": "代码清单33-3: 汇总表用例的断言策略（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-033.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单33-3_ 汇总表用例的断言策略（节选）.ts",
+    "source": "src/app/features/summary/summary-list.spec.ts"
+  },
+  {
+    "title": "代码清单33-4: 复刻工程的 3 条纯函数单测",
+    "lang": "ts",
+    "chapter_file": "chapter-033.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单33-4_ 复刻工程的 3 条纯函数单测.ts",
+    "source": "lab/ch33/summary-delivery-check/src/app/summary-metrics.spec.ts"
+  },
+  {
+    "title": "代码清单33-5: 复刻工程的 2 条组件测试",
+    "lang": "ts",
+    "chapter_file": "chapter-033.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单33-5_ 复刻工程的 2 条组件测试.ts",
+    "source": "lab/ch33/summary-delivery-check/src/app/summary-table.spec.ts"
+  },
+  {
+    "title": "代码清单33-6: 案例一交付验收命令",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 274,
+    "extracted_file": "src\\代码清单33-6_ 案例一交付验收命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-1: 案例仓路由表（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单34-1_ 案例仓路由表（节选）.ts",
+    "source": "src/app/app.routes.ts"
+  },
+  {
+    "title": "代码清单34-2: 案例仓应用装配",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 81,
+    "extracted_file": "src\\代码清单34-2_ 案例仓应用装配.ts",
+    "source": "src/app/app.config.ts"
+  },
+  {
+    "title": "代码清单34-3: 案例仓登录守卫",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单34-3_ 案例仓登录守卫.ts",
+    "source": "src/app/auth.guard.ts"
+  },
+  {
+    "title": "代码清单34-4: 案例仓会话服务（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 119,
+    "extracted_file": "src\\代码清单34-4_ 案例仓会话服务（节选）.ts",
+    "source": "src/state/tenant-store.service.ts"
+  },
+  {
+    "title": "代码清单34-5: 案例仓租户切换器（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单34-5_ 案例仓租户切换器（节选）.ts",
+    "source": "src/app/app-shell/tenant-switcher.ts"
+  },
+  {
+    "title": "代码清单34-6: 案例仓登录页（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 193,
+    "extracted_file": "src\\代码清单34-6_ 案例仓登录页（节选）.ts",
+    "source": "src/app/pages/login-page.ts"
+  },
+  {
+    "title": "代码清单34-7: 案例仓用户菜单模板（节选）",
+    "lang": "html",
+    "chapter_file": "chapter-034.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单34-7_ 案例仓用户菜单模板（节选）.html",
+    "source": "src/app/app-shell/user-menu.ts"
+  },
+  {
+    "title": "代码清单34-8: 案例仓角色列表页（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 247,
+    "extracted_file": "src\\代码清单34-8_ 案例仓角色列表页（节选）.ts",
+    "source": "src/app/pages/role-list-page.ts"
+  },
+  {
+    "title": "代码清单34-9: 案例仓角色菜单授权页（节选）",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 280,
+    "extracted_file": "src\\代码清单34-9_ 案例仓角色菜单授权页（节选）.ts",
+    "source": "src/app/pages/role-menu-grant-page.ts"
+  },
+  {
+    "title": "代码清单34-10: 复刻层租户切换最小实现",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 377,
+    "extracted_file": "src\\代码清单34-10_ 复刻层租户切换最小实现.ts",
+    "source": "lab/ch34/saas-tenant-rbac-map/src/app/tenant-switch-min.ts"
+  },
+  {
+    "title": "代码清单34-11: 复刻层两条测试",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 432,
+    "extracted_file": "src\\代码清单34-11_ 复刻层两条测试.ts",
+    "source": "lab/ch34/saas-tenant-rbac-map/src/app/tenant-switch-min.spec.ts"
+  },
+  {
+    "title": "代码清单35-1: 用户列表操作列（五个动作各挂一枚标记）",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 18,
+    "extracted_file": "src\\代码清单35-1_ 用户列表操作列（五个动作各挂一枚标记）.ts",
+    "source": "src/app/pages/user-list-page.html"
+  },
+  {
+    "title": "代码清单35-2: 生成服务与契约类型的引入",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单35-2_ 生成服务与契约类型的引入.ts",
+    "source": "src/app/pages/user-list-page.ts"
+  },
+  {
+    "title": "代码清单35-3: 成员列表查询（五元缓存键）",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单35-3_ 成员列表查询（五元缓存键）.ts",
+    "source": "src/app/pages/user-list-page.ts"
+  },
+  {
+    "title": "代码清单35-4: 变更后的统一失效出口",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单35-4_ 变更后的统一失效出口.ts",
+    "source": "src/app/pages/user-list-page.ts"
+  },
+  {
+    "title": "代码清单35-5: 候选搜索防抖三行",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单35-5_ 候选搜索防抖三行.ts",
+    "source": "src/app/pages/user-list-page.ts"
+  },
+  {
+    "title": "代码清单35-6: 订阅列表键与状态码三态",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 111,
+    "extracted_file": "src\\代码清单35-6_ 订阅列表键与状态码三态.ts",
+    "source": "src/app/pages/tenant-applications-list-page.ts"
+  },
+  {
+    "title": "代码清单35-7: 应用维护页操作列",
+    "lang": "html",
+    "chapter_file": "chapter-035.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单35-7_ 应用维护页操作列.html",
+    "source": "src/app/pages/app-list-page.html"
+  },
+  {
+    "title": "代码清单35-8: 菜单树操作列（编辑与移动）",
+    "lang": "html",
+    "chapter_file": "chapter-035.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单35-8_ 菜单树操作列（编辑与移动）.html",
+    "source": "src/app/pages/menu-tree-page.html"
+  },
+  {
+    "title": "代码清单35-9: Orval 配置（合约输入与 tags-split 输出）",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单35-9_ Orval 配置（合约输入与 tags-split 输出）.ts",
+    "source": "orval.config.ts"
+  },
+  {
+    "title": "代码清单35-10: 类型检查、生产构建与本地托管",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单35-10_ 类型检查、生产构建与本地托管.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-11: 后端取值函数与登录 clientId 承载位",
+    "lang": "ts",
+    "chapter_file": "chapter-035.md",
+    "line": 212,
+    "extracted_file": "src\\代码清单35-11_ 后端取值函数与登录 clientId 承载位.ts",
+    "source": "src/api/backend-config.ts"
+  }
+]

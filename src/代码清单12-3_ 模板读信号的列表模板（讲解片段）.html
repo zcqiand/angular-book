@@ -1,0 +1,10 @@
+<section>
+  <input type="text" #kw (input)="onSearch(kw.value)" placeholder="搜索商品名称" />
+  <ul>
+    @for (row of filtered(); track row.id) {
+      <li>{{ row.name }}：{{ row.price }} 元</li>
+    } @empty {
+      <li>没有匹配的商品</li>
+    }
+  </ul>
+</section>

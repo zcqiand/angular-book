@@ -1,0 +1,10 @@
+<!-- 不可行写法（实测 NG5002）：模板表达式不支持 as 断言，此行编译无法通过 -->
+<input (input)="onInput(($event.target as HTMLInputElement).value)" />
+<!-- 可行替代一：模板引用变量 #inp，元素身份显式化为 HTMLInputElement -->
+<input #inp (input)="onInput(inp.value)" />
+<!-- 可行替代二：$any() 绕过检查，类型责任交回作者 -->
+<input (input)="onInput($any($event.target).value)" />
+<!-- 工程采用（修法二，与第 4 章口径一致）：模板传 $event，方法签名改为
+     onInput(event: Event)，方法体内判断 event.target instanceof HTMLInputElement，
+     通过后再读 target.value -->
+<input (input)="onInput($event)" />

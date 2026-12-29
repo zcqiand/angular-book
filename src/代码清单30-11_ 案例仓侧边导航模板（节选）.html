@@ -1,0 +1,25 @@
+<aside
+  [attr.data-collapsed]="collapsed()"
+  data-fn="M01.F04.I01"
+  data-testid="sidebar-nav"
+  aria-label="主导航"
+>
+  <!-- ……（品牌区与折叠按钮略）…… -->
+  <nav aria-label="菜单树">
+    <!-- ……（加载中与空态分支略，随后的 } 闭合被省略的 @if 块）…… -->
+    } @else { @for (row of rows(); track row.node.id) { @if (row.kind === "group") {
+    <!-- ……（分组头渲染略）…… -->
+    } @else {
+    <button
+      type="button"
+      class="leaf"
+      [class.selected]="selectedCode() === row.node.code"
+      [disabled]="!row.node.path && row.node.path !== ''"
+      (click)="onSelect(row.node)"
+      [attr.data-fn]="'m-' + row.node.code"
+    >
+      <!-- ……（图标与文字略）…… -->
+    </button>
+    } } }
+  </nav>
+</aside>

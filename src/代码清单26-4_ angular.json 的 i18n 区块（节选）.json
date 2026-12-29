@@ -1,0 +1,8 @@
+"i18n": {
+  "sourceLocale": "zh-CN",
+  "locales": {
+    "en-US": {
+      "translation": "src/locale/messages.en-US.xlf"
+    }
+  }
+}

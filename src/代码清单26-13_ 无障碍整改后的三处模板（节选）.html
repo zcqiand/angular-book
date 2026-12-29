@@ -1,0 +1,9 @@
+@if (syncTip()) {
+  <div role="status" aria-live="polite" i18n>数据已刷新</div>
+}
+<button type="button" (click)="openHelp()" aria-label="打开填写帮助">?</button>
+<input type="text" name="sampleId" aria-label="样本编号" aria-describedby="sample-id-help sample-id-error"
+       [attr.aria-invalid]="sampleIdError() ? 'true' : null" />
+@if (sampleIdError()) {
+  <p class="error-text" id="sample-id-error" role="alert" i18n>样本编号不能为空</p>
+}

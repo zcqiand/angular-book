@@ -1,0 +1,5 @@
+<!-- 优化前：直接引用大尺寸 PNG，固有尺寸缺失 -->
+<img class="hero" src="assets/hero.png" alt="实验室照片">
+
+<!-- 优化后：NgOptimizedImage 接管，固有尺寸与优先级显式声明 -->
+<img ngSrc="assets/hero.webp" width="640" height="360" priority alt="实验室照片">

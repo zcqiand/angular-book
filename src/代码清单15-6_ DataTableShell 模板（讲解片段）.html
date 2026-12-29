@@ -1,0 +1,24 @@
+<table>
+  <thead>
+    <tr>
+      @for (col of columns(); track col.field) {
+        <th>{{ col.title }}</th>
+      }
+    </tr>
+  </thead>
+  <tbody>
+    @for (row of rows(); track row) {
+      <tr>
+        @for (col of columns(); track col.field) {
+          <td>
+            {{ row[col.field] }}
+            <!-- 自定义单元格形态：调用方在列描述上给出 cell 模板后改走模板注入，
+                 启用时在组件 imports 数组加入 NgTemplateOutlet（截至 Angular v22.x）：
+                 <ng-container [ngTemplateOutlet]="col.cell"
+                               [ngTemplateOutletContext]="{ $implicit: row }" /> -->
+          </td>
+        }
+      </tr>
+    }
+  </tbody>
+</table>

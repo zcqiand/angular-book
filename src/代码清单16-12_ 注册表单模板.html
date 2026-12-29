@@ -1,0 +1,52 @@
+<form [formRoot]="profileForm" class="register">
+  <label>
+    用户名
+    <input [formField]="profileForm.username" />
+  </label>
+  @if (profileForm.username().pending()) {
+    <p class="checking">正在检查用户名可用性……</p>
+  }
+  @if (profileForm.username().touched() && profileForm.username().invalid()) {
+    @for (e of profileForm.username().errors(); track e.kind) {
+      <p class="error">{{ e.message }}</p>
+    }
+  }
+
+  <label>
+    邮箱
+    <input [formField]="profileForm.email" type="email" />
+  </label>
+  @if (profileForm.email().touched() && profileForm.email().invalid()) {
+    @for (e of profileForm.email().errors(); track e.kind) {
+      <p class="error">{{ e.message }}</p>
+    }
+  }
+
+  <label>
+    账号类型
+    <select [formField]="profileForm.accountType">
+      <option value="personal">个人</option>
+      <option value="company">企业</option>
+    </select>
+  </label>
+
+  @if (!profileForm.companyName().hidden()) {
+    <label>
+      企业名称
+      <input [formField]="profileForm.companyName" />
+    </label>
+    @if (profileForm.companyName().touched() && profileForm.companyName().invalid()) {
+      @for (e of profileForm.companyName().errors(); track e.kind) {
+        <p class="error">{{ e.message }}</p>
+      }
+    }
+  }
+
+  @if (serverError()) {
+    <p class="error">{{ serverError() }}</p>
+  }
+  @if (succeeded()) {
+    <p class="success">注册成功。</p>
+  }
+  <button type="submit" [disabled]="!profileForm().valid()">注册</button>
+</form>

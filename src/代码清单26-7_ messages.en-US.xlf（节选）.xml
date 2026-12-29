@@ -1,0 +1,8 @@
+<trans-unit id="..." datatype="html">
+  <source>试验数据一览</source>
+  <target>Experiment Data Overview</target>
+</trans-unit>
+<trans-unit id="9151075755007889099" datatype="html">
+  <source>{VAR_PLURAL, plural, =0 {没有项目} other {<x id="INTERPOLATION"/> 个项目}}</source>
+  <target>{VAR_PLURAL, plural, =0 {no projects} one {<x id="INTERPOLATION"/> project} other {<x id="INTERPOLATION"/> projects}}</target>
+</trans-unit>

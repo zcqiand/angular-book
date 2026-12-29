@@ -1,0 +1,16 @@
+{
+  // 本文件对应 lab/ch14/strict-templates/tsconfig.json，清单展开本章实验加入的
+  // 两个键；CLI 生成的其余 compilerOptions 默认项（编译目标、模块解析等）以
+  // lab/ch14 实测记录为准，完整文件随 lab 工程交付
+  "compilerOptions": {
+    // 语言侧严格模式：随 strict 一并开启 strictNullChecks、noImplicitAny 等选项，
+    // 是 14.2 节模板严格检查的语言侧前提（第 2 章严格模式在工程层的落点）；
+    // CLI 生成的 tsconfig 不含此键；不写时语言侧严格检查仍由 TypeScript 6 默认生效（14.2 节口径），写出属团队约定与可移植性动作
+    "strict": true
+  },
+  "angularCompilerOptions": {
+    // 严格模板类型检查（14.2 节）：使模板绑定在编译期与组件类型对齐；
+    // 22.3 默认即 true，写出为显式声明，显式写为 false 才是退出请求
+    "strictTemplates": true
+  }
+}

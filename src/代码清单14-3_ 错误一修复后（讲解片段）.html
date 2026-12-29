@@ -1,0 +1,3 @@
+<!-- 组件类补一行（主修法）：readonly userName = computed(() => this.name()); -->
+<!-- 对照修法：模板直接改用已有属性，写作 {{ name() }}，无须新增成员 -->
+<p>姓名：{{ userName() }}</p>

@@ -1,0 +1,9 @@
+<!-- 优化前：按位置对齐，重排与乱序插入时行视图跟着位置走 -->
+@for (item of filteredItems(); track $index) {
+  <li class="row">{{ item.title }}</li>
+}
+
+<!-- 优化后：按 id 对齐，同 id 的行原地复用，行内状态不错位 -->
+@for (item of visibleItems(); track item.id) {
+  <li class="row">{{ item.title }}</li>
+}

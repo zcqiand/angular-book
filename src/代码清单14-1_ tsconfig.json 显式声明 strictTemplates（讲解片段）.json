@@ -1,0 +1,12 @@
+{
+  "angularCompilerOptions": {
+    // strictTemplates 显式声明：22.3 未写即 true，写出为团队约定与选项面控制
+    "strictTemplates": true
+    // strictNullChecks：模板里 null 与 undefined 不再宽放，可空值须先收窄再访问
+    // strictInputTypes：属性绑定的表达式按组件输入的声明类型检查
+    // strictAttributeTypes：静态属性与指令的属性值按实际声明类型检查
+    // strictDomEventTypes：DOM 事件的 $event 按官方事件类型检查
+    // strictOutputEventTypes：组件输出事件的 $event 载荷按输出声明类型检查
+    // strictInjectionParameters：注入参数按其声明的类型检查
+  }
+}

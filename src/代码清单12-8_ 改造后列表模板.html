@@ -1,0 +1,13 @@
+<section>
+  <h2>列表（OnPush 信号版）</h2>
+  <input #input type="text" [value]="keyword()" (input)="onKeyword(input.value)" />
+  <ul>
+    @for (row of filtered(); track row.id) {
+      <li>{{ row.label }}：{{ row.score }} 分</li>
+    } @empty {
+      <li>没有匹配的条目</li>
+    }
+  </ul>
+  <p>检查计数：{{ cdCounter.count() }}</p>
+  <button type="button" (click)="cdCounter.reset()">重置计数</button>
+</section>

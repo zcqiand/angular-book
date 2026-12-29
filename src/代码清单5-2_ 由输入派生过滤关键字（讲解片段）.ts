@@ -1,0 +1,1 @@
+readonly lowered = computed(() => this.keyword().toLowerCase());

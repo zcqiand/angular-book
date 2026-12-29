@@ -1,0 +1,6 @@
+<section>
+  <h3>{{ caption() }}</h3>
+  <!-- 模板引用变量 chartHost 是 viewChild 查询的读取对象，渲染前查询拿不到它 -->
+  <canvas #chartHost></canvas>
+  <p>样本点数：{{ points().length }}</p>
+</section>

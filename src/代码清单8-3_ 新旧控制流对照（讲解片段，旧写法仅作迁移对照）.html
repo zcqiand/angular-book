@@ -1,0 +1,11 @@
+<!-- 旧结构型指令：星号前缀写在元素上，一段指令接管一个元素（迁移对照，不作新代码写法） -->
+<p *ngIf="ready">就绪</p>
+<p *ngFor="let row of rows">{{ row.name }}</p>
+
+<!-- 新版内置控制流：块语法，花括号包住内容 -->
+@if (ready) {
+  <p>就绪</p>
+}
+@for (row of rows; track row.id) {
+  <p>{{ row.name }}</p>
+}

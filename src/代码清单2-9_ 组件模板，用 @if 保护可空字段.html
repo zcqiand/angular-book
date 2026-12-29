@@ -1,0 +1,7 @@
+<p>{{ employee.name }}</p>
+@if (employee.department) {
+  <p>部门：{{ employee.department.name }}</p>
+} @else {
+  <p>部门：未分配</p>
+}
+<p>共 {{ page.total }} 条记录</p>

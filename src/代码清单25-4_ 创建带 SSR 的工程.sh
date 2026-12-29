@@ -1,0 +1,1 @@
+ng new ssr-demo --ssr

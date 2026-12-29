@@ -1,0 +1,4 @@
+"options": {
+  "server": "src/main.server.ts",
+  "outputMode": "server"
+}

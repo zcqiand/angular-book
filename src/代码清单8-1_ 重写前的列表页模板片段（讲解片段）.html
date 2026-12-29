@@ -1,0 +1,12 @@
+@if (status === 'loading') {
+  <p>加载中</p>
+}
+@if (status === 'error') {
+  <p>加载失败</p>
+}
+@if (status === 'ready') {
+  @for (row of rows; track row.id) {
+    <p>{{ row.name }}（{{ row.category }}）</p>
+  }
+}
+<p>{{ status === 'loading' ? '加载中' : status === 'error' ? '错误' : '就绪' }}</p>

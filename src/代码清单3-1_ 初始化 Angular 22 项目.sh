@@ -1,0 +1,1 @@
+npx @angular/cli@22 new angular-book-demo --style=css --routing

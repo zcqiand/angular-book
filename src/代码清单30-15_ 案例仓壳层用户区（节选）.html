@@ -1,0 +1,18 @@
+      <div class="user-area">
+        @if (displayName()) {
+        <span class="user-name" data-testid="appshell-user-name"
+          >{{ displayName() }}</span
+        >
+        } @if (state().kind === "authenticated") {
+        <app-tenant-switcher />
+        <button
+          mat-stroked-button
+          data-fn="M01.F05.I04"
+          data-testid="logout-button"
+          (click)="onLogout()"
+        >
+          <mat-icon>logout</mat-icon>
+          登出
+        </button>
+        }
+      </div>

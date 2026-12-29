@@ -1,0 +1,1 @@
+{ path: 'admin', loadChildren: ..., canActivate: [authGuard] },

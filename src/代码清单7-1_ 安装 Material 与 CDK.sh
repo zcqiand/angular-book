@@ -1,0 +1,1 @@
+npm install @angular/material@^22.2.5 @angular/cdk@^22.2.5

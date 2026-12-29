@@ -1,0 +1,7 @@
+"scripts": {
+  "test": "ng test"
+},
+"devDependencies": {
+  "vitest": "^4.0.8",
+  "jsdom": "^30.0.0"
+}

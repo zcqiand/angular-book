@@ -1,0 +1,5 @@
+<!-- 具名槽位：select 按属性选择器匹配片段 -->
+<ng-content select="[cardTitle]" />
+<ng-content select="[cardBody]" />
+<!-- 兜底槽：不带 select，接住所有未被前面具名槽位挑走的内容 -->
+<ng-content />

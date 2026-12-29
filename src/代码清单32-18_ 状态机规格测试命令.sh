@@ -1,0 +1,1 @@
+npx vitest run src/app/flow-machine.spec.ts

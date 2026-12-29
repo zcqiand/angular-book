@@ -1,0 +1,6 @@
+@if (profileForm.username().touched() && profileForm.username().invalid()) {
+  @for (e of profileForm.username().errors(); track e.kind) {
+    <p class="error">{{ e.message }}</p>
+  }
+}
+<button type="submit" [disabled]="!profileForm().valid()">注册</button>

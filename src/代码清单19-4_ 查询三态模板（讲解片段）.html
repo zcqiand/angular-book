@@ -1,0 +1,11 @@
+@if (contracts.isPending()) {
+  <p class="loading">加载中……</p>
+} @else if (contracts.isError()) {
+  <p class="error">{{ contracts.error().message }}</p>
+} @else {
+  <ul>
+    @for (c of contracts.data(); track c.id) {
+      <li>{{ c.name }}</li>
+    }
+  </ul>
+}

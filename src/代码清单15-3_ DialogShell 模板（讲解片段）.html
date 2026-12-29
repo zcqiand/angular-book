@@ -1,0 +1,17 @@
+<!-- 原生 dialog 承担弹层本体：遮罩与 Esc 由 showModal() 与浏览器实现 -->
+<dialog #dialogEl class="dialog-shell" (close)="onClosed()">
+  <header>
+    <ng-content select="[dialogTitle]"></ng-content>
+  </header>
+
+  <!-- 不带 select 的兜底槽：接住标题与操作区之外的全部投影内容 -->
+  <div class="dialog-body">
+    <ng-content></ng-content>
+  </div>
+
+  <footer>
+    <ng-content select="[dialogActions]"></ng-content>
+    <!-- 关闭只写 open：close() 的调用权收在 effect 一处 -->
+    <button type="button" (click)="open.set(false)">关闭</button>
+  </footer>
+</dialog>

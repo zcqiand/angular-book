@@ -1,0 +1,1 @@
+npx http-server dist/build-deploy-demo/browser -p 8080

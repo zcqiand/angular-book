@@ -1,0 +1,16 @@
+<section>
+  <h2>筛选列表</h2>
+  <input #input type="text" [value]="keyword()" (input)="keyword.set(input.value)" />
+  <ul>
+    @for (row of filtered(); track row.id) {
+      <li (click)="pick(row)" [class.selected]="row.id === selected()?.id">
+        {{ row.label }}：{{ row.score }} 分
+      </li>
+    } @empty {
+      <li>没有匹配的条目</li>
+    }
+  </ul>
+  @if (selected(); as current) {
+    <p>当前选中：{{ current.label }}（{{ current.score }} 分）</p>
+  }
+</section>

@@ -1,0 +1,4 @@
+<input name="keyword" [(ngModel)]="filters.keyword" required #kw="ngModel" />
+@if (submitted && kw.invalid) {
+  <p>请输入关键字后再提交</p>
+}

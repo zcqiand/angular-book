@@ -1,0 +1,7 @@
+<ul>
+  @for (item of filteredItems; track item.id) {
+    <li>{{ item.name }}（{{ item.category }}）</li>
+  } @empty {
+    <li>没有匹配的设备</li>
+  }
+</ul>

@@ -1,0 +1,11 @@
+<!-- 迁移前：星号前缀指令，一段指令接管一个元素 -->
+<p *ngIf="task.done">{{ task.title }}</p>
+<li *ngFor="let task of tasks">{{ task.title }}</li>
+
+<!-- 迁移后：块语法，@for 补 track（审查改写后形态） -->
+@if (task.done) {
+  <p>{{ task.title }}</p>
+}
+@for (task of tasks; track task.id) {
+  <li>{{ task.title }}</li>
+}

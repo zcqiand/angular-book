@@ -1,0 +1,7 @@
+<!-- nullable-user.html（修复后）：user() 经真值判断收窄，as u 给非空值起名，分支内 u 已是 User -->
+@if (user(); as u) {
+  <p>当前用户：{{ u.name }}</p>
+}
+
+<!-- 另一条通路写在组件类，模板改读 displayName()： -->
+<!-- readonly displayName = computed(() => this.user()?.name ?? '访客'); -->

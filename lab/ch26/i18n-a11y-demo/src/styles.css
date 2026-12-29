@@ -1,0 +1,38 @@
+/* 试验数据主题（全书试验数据一致）：浅底深字，保证正文与底色对比可读 */
+body {
+  margin: 2rem auto;
+  max-width: 42rem;
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+  background: #f7f7f5;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.4rem 1.2rem;
+  cursor: pointer;
+}
+
+.help-text {
+  color: #555;
+}
+
+.error-text {
+  color: #b00020;
+}
+
+.sync-tip {
+  color: #1a1a1a;
+  background: #e6f4ea;
+  padding: 0.5rem 1rem;
+}
+
+.help-dialog {
+  border: 1px solid #1a1a1a;
+  padding: 1.5rem;
+  max-width: 24rem;
+}
+
+.help-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}

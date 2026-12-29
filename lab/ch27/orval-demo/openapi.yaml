@@ -1,0 +1,80 @@
+openapi: 3.0.3
+info:
+  title: 合同服务
+  version: 1.1.0
+servers:
+  - url: http://localhost:3000
+paths:
+  /contracts:
+    get:
+      tags: [contracts]
+      operationId: listContracts
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: offset
+          in: query
+          schema: { type: integer, minimum: 0 }
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 100 }
+      responses:
+        '200':
+          description: 合同分页列表
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ContractList'
+  /contracts/{id}:
+    get:
+      tags: [contracts]
+      operationId: getContract
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: integer }
+      responses:
+        '200':
+          description: 合同详情
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Contract'
+        '404':
+          description: 合同不存在
+  /health:
+    get:
+      tags: [internal]
+      operationId: healthCheck
+      responses:
+        '200':
+          description: 服务健康状态
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status: { type: string }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    Contract:
+      type: object
+      properties:
+        id: { type: integer }
+        title: { type: string }
+        amount: { type: number }
+        signedAt: { type: string, format: date }
+    ContractList:
+      type: object
+      properties:
+        items:
+          type: array
+          items: { $ref: '#/components/schemas/Contract' }
+        total: { type: integer }

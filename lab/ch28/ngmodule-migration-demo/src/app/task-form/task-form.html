@@ -1,0 +1,18 @@
+<h2>新建任务</h2>
+<!-- 迁移后形态：Signal Forms——校验规则集中在 form() 的 schema（对应正文 28.6），模板只留 [formField] 绑定 -->
+<form (ngSubmit)="submit()">
+  <label>
+    任务名
+    <input [formField]="taskForm.title" type="text" />
+  </label>
+  @if (taskForm.title().touched() && taskForm.title().invalid()) {
+    @for (e of taskForm.title().errors(); track e.kind) {
+      <p class="error">{{ e.message }}</p>
+    }
+  }
+  <label>
+    估点
+    <input [formField]="taskForm.estimate" type="number" />
+  </label>
+  <button type="submit" [disabled]="!taskForm().valid()">添加</button>
+</form>

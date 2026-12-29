@@ -1,0 +1,16 @@
+<h2>任务列表</h2>
+@if (tasks.length === 0) {
+  <p class="empty">暂无任务</p>
+}
+<ul>
+  <!-- 迁移前形态：星号前缀指令（对应正文清单 28-7 的对照前态） -->
+  @for (task of tasks; track task) {
+    <li>
+      <label>
+        <input type="checkbox" [checked]="task.done" (change)="toggle(task.id)" />
+        {{ task.title }}（估点 {{ task.estimate }}）
+      </label>
+    </li>
+  }
+</ul>
+<p class="refresh">上次刷新：{{ lastRefreshed | date: 'HH:mm:ss' }}</p>

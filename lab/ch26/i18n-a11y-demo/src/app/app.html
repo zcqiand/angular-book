@@ -1,0 +1,24 @@
+<h1 i18n>试验数据一览</h1>
+<button type="button" (click)="submit()" i18n>提交</button>
+<p class="help-text" id="sample-id-help" i18n>样本编号由字母与数字组成</p>
+
+<p i18n>{projectCount(), plural, =0 {没有项目} other {{{projectCount()}} 个项目}}</p>
+<p i18n>{syncState(), select, done {同步已完成} running {正在同步}}</p>
+<p i18n>同步时间 {{ syncedAt() | date:'short' }}</p>
+
+@if (syncTip()) {
+  <div role="status" aria-live="polite" i18n>数据已刷新</div>
+}
+<button type="button" (click)="openHelp()" aria-label="打开填写帮助">?</button>
+<input type="text" name="sampleId" aria-label="样本编号" aria-describedby="sample-id-help sample-id-error"
+       #sampleIdInput (input)="updateSampleId(sampleIdInput.value)"
+       [attr.aria-invalid]="sampleIdError() ? 'true' : null" />
+@if (sampleIdError()) {
+  <p class="error-text" id="sample-id-error" role="alert" i18n>样本编号不能为空</p>
+}
+
+<dialog #helpDialog cdkTrapFocus class="help-dialog">
+  <h2 i18n>填写帮助</h2>
+  <p i18n>样本编号由字母与数字组成。</p>
+  <button type="button" (click)="closeHelp()" i18n>关闭</button>
+</dialog>

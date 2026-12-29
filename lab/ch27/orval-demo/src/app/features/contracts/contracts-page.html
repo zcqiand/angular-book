@@ -1,0 +1,9 @@
+<h2>合同列表</h2>
+<p>page-note：列表来自生成的 ContractsService，分页与字段口径随合约。</p>
+<ul>
+  @for (c of contracts(); track c.id) {
+    <li>{{ c.title }} — 金额 {{ c.amount }}，签署日 {{ c.signedAt }}</li>
+  } @empty {
+    <li>暂无合同数据</li>
+  }
+</ul>
